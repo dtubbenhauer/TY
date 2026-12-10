@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "title": "The Tambara–Yamagami calculus and finite semigroups — AI reading companion",
+  "authors_of_paper": [
+    "Super Cao",
+    "Daniel Tubbenhauer"
+  ],
+  "snapshot_date": "2026-12-10",
+  "repository": "https://github.com/dtubbenhauer/TY",
+  "entry_point": "AI_README.md",
+  "source": {
+    "tex": "ai/source.tex",
+    "tex_sha256": "fdab9d6b792b5d7643e413f4f15506fe5a635fbf1dda1604fd72e7c28f1fed4f",
+    "pdf": "ai/source.pdf",
+    "pdf_sha256": "2d9463dc9b552fac0b6aceb929d53c110ee54353161c8a9a2e27ddba2b676530",
+    "authoritative_repository_copy": "paper/main.tex"
+  },
+  "editorial_review": {
+    "date": "2026-12-10",
+    "tex_sha256": "fdab9d6b792b5d7643e413f4f15506fe5a635fbf1dda1604fd72e7c28f1fed4f",
+    "pdf_sha256": "2d9463dc9b552fac0b6aceb929d53c110ee54353161c8a9a2e27ddba2b676530",
+    "scope": "The guides and drawing conventions were checked against the compiled paper. The proof map covers the 76 numbered theorems, propositions and lemmas in Sections 2–8."
+  },
+  "needs_editorial_review": false,
+  "hand_maintained_files": [
+    "AI_README.md",
+    "llms.txt",
+    "CITATION.cff",
+    "ai/diagrams.md",
+    "ai/cubic-channels.json",
+    "ai/UPLOAD.md"
+  ],
+  "generated_text": "ai/paper.md",
+  "section_files": [
+    {
+      "section": "1",
+      "file": "ai/sections/01-introduction.md"
+    },
+    {
+      "section": "2",
+      "file": "ai/sections/02-the-black-strand-calculus.md"
+    },
+    {
+      "section": "3",
+      "file": "ai/sections/03-adding-the-red-strand.md"
+    },
+    {
+      "section": "4",
+      "file": "ai/sections/04-local-recoupling.md"
+    },
+    {
+      "section": "5",
+      "file": "ai/sections/05-global-recoupling.md"
+    },
+    {
+      "section": "6",
+      "file": "ai/sections/06-endomorphism-algebras.md"
+    },
+    {
+      "section": "7",
+      "file": "ai/sections/07-duality-and-traces.md"
+    },
+    {
+      "section": "8",
+      "file": "ai/sections/08-braidings-twists-and-closures.md"
+    }
+  ],
+  "conversion_counts": {
+    "sections": 8,
+    "subsections": 46,
+    "statements": 153,
+    "theorems_lemmas_propositions": 76,
+    "proofs": 76,
+    "labels": 209,
+    "bibliography_entries": 53,
+    "diagram_occurrences": 523,
+    "math_spans": 2400
+  },
+  "conversion_checks": [
+    "Every numbered statement has its original number and exact source slice.",
+    "Every original label has a reading-edition anchor. All recorded label, section and statement pages match the corresponding PDF named destinations.",
+    "Every cited bibliography key resolves.",
+    "Every diagram occurrence has a source record and a reading-edition marker.",
+    "Every theorem, proposition and lemma has its exact proof source. Together the indexed proofs cover every proof environment.",
+    "Every protected math/citation/reference token survives the prose conversion.",
+    "All statement page links are checked against visible statement numbers in the compiled PDF.",
+    "Math spans are protected from Pandoc and retain TeX, with documented macro/drawing substitutions."
+  ],
+  "files": [
+    {
+      "path": "AI_README.md",
+      "bytes": 12442,
+      "sha256": "f403d81aa7eb4539dbab66fb1715c2ee3da32ce2923d3b3b1c3fae50f192294a"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 1065,
+      "sha256": "7c2cacba01e59bfb0573d1c13127ca77953a208d54dce0b7d7faa2b0c0d63038"
+    },
+    {
+      "path": "ai/UPLOAD.md",
+      "bytes": 1140,
+      "sha256": "e8346e81b61d9403c15786791f756bae4b5f36e75df1844629f0dfcb0ac14895"
+    },
+    {
+      "path": "ai/build-report.json",
+      "bytes": 18208,
+      "sha256": "624c8d98a6f4b12dcbd2205182a783bcfba6313448ddb0467d5a2e9f303e9e50"
+    },
+    {
+      "path": "ai/cubic-channels.json",
+      "bytes": 2133,
+      "sha256": "dfbaf97014eea3886d59b059413b58448e4187ddcb9e451f8834a0572e47c99d"
+    },
+    {
+      "path": "ai/diagram-index.md",
+      "bytes": 91838,
+      "sha256": "dbaab9173d918f2e3bbcbbbf0c7fd4a89b9d0168628137aac5dbbee53b085ce0"
+    },
+    {
+      "path": "ai/diagrams.md",
+      "bytes": 6199,
+      "sha256": "86db437e10bbfd94ae7fd42b7ffdb45fdf0a2901fa710d8066024c8cbf816bd6"
+    },
+    {
+      "path": "ai/index.json",
+      "bytes": 456899,
+      "sha256": "27a1b6d803f20ed2fa983d3e1de0cd6a33d730a521927fba394cc13560ec9d10"
+    },
+    {
+      "path": "ai/paper.md",
+      "bytes": 250685,
+      "sha256": "62467651ac52cd069dac03075611efe36a6e5f5b0fa83dfc234afb09aa5988b7"
+    },
+    {
+      "path": "ai/sections/01-introduction.md",
+      "bytes": 16785,
+      "sha256": "a5e053878674152cc560bc66f33ba7846c8a73b0ac3be6c06cb967becad7d896"
+    },
+    {
+      "path": "ai/sections/02-the-black-strand-calculus.md",
+      "bytes": 32903,
+      "sha256": "b77d289f8ccb6d7d579f16ae3d7c235f6354f476179a13ac98bcd446103516d0"
+    },
+    {
+      "path": "ai/sections/03-adding-the-red-strand.md",
+      "bytes": 16067,
+      "sha256": "b217c3bd3397e812d89597c313b2896b48ecf7da673249556a96aaad0ceb4182"
+    },
+    {
+      "path": "ai/sections/04-local-recoupling.md",
+      "bytes": 33588,
+      "sha256": "2e6780805a7ae0a31d5db3950e6a84283099f64c9c3215670a55cb7f99bc4261"
+    },
+    {
+      "path": "ai/sections/05-global-recoupling.md",
+      "bytes": 29971,
+      "sha256": "4128ebb528cb642161499edb34226ec91fe5b1db0a5d2a09c425c0e67b12f001"
+    },
+    {
+      "path": "ai/sections/06-endomorphism-algebras.md",
+      "bytes": 32563,
+      "sha256": "4980fc38ba3b8e49f3c5af238297e97320e8529ed7880f19eda09639e6373931"
+    },
+    {
+      "path": "ai/sections/07-duality-and-traces.md",
+      "bytes": 34025,
+      "sha256": "cb32e5be48d3c6ff52e05e61ca09dbe814139aec8b5e1ba01e6fa487b95580c3"
+    },
+    {
+      "path": "ai/sections/08-braidings-twists-and-closures.md",
+      "bytes": 37794,
+      "sha256": "f42ad84842d8b9b412ff42c3adfedf93b3ffd4b2e21e9cef56b18332a6132757"
+    },
+    {
+      "path": "ai/sections/09-references.md",
+      "bytes": 23119,
+      "sha256": "88e88fec2436e0b3e629c1e5b7526491fdee9018bdd87c2ca9debb7fd6504e18"
+    },
+    {
+      "path": "ai/sections/README.md",
+      "bytes": 832,
+      "sha256": "dbd19c0e3d5d5e111ff9d38e3c288043ee60e5dbb8d8612a1b1b70d14baab01b"
+    },
+    {
+      "path": "ai/source.pdf",
+      "bytes": 819308,
+      "sha256": "2d9463dc9b552fac0b6aceb929d53c110ee54353161c8a9a2e27ddba2b676530"
+    },
+    {
+      "path": "ai/source.tex",
+      "bytes": 246411,
+      "sha256": "fdab9d6b792b5d7643e413f4f15506fe5a635fbf1dda1604fd72e7c28f1fed4f"
+    },
+    {
+      "path": "ai/tools/build_companion.py",
+      "bytes": 34009,
+      "sha256": "1868d3221a67d35d48f7bea929d3665f1146e92764d606131f5ddd9653a352c4"
+    },
+    {
+      "path": "ai/tools/update_manifest.py",
+      "bytes": 5393,
+      "sha256": "96f10e5f2c3529db4b6a2cf08f67fdc43ac882235faa81a345fa7d681e311cd2"
+    },
+    {
+      "path": "llms.txt",
+      "bytes": 5398,
+      "sha256": "36b4889bbbcf4c1cf3158163ce3f75fab4d486be2d5bd0bde7c3c1108474f14d"
+    }
+  ]
+}

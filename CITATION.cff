@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "For the mathematics, cite the paper below. For the code, use the separate BibTeX entry in the repository README."
+type: software
+title: "Code and more for the paper The Tambara–Yamagami calculus and finite semigroups"
+url: "https://github.com/dtubbenhauer/TY"
+repository-code: "https://github.com/dtubbenhauer/TY"
+authors:
+  - family-names: Cao
+    given-names: Super
+  - family-names: Tubbenhauer
+    given-names: Daniel
+    orcid: "https://orcid.org/0000-0001-7265-5047"
+preferred-citation:
+  type: unpublished
+  title: "The Tambara–Yamagami calculus and finite semigroups"
+  authors:
+    - family-names: Cao
+      given-names: Super
+    - family-names: Tubbenhauer
+      given-names: Daniel
+      orcid: "https://orcid.org/0000-0001-7265-5047"
+  year: 2026
+  url: "https://arxiv.org/abs/2609.28957"
+  notes: "The paper directory contains the revision accompanying the Lean formalization."
+keywords:
+  - Tambara–Yamagami categories
+  - finite semigroups
+  - group ideals
+  - diagrammatic calculus
+  - fusion categories
+  - Lean

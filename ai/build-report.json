@@ -1,0 +1,830 @@
+{
+  "snapshot_date": "2026-12-10",
+  "section_files": [
+    {
+      "section": "1",
+      "file": "ai/sections/01-introduction.md"
+    },
+    {
+      "section": "2",
+      "file": "ai/sections/02-the-black-strand-calculus.md"
+    },
+    {
+      "section": "3",
+      "file": "ai/sections/03-adding-the-red-strand.md"
+    },
+    {
+      "section": "4",
+      "file": "ai/sections/04-local-recoupling.md"
+    },
+    {
+      "section": "5",
+      "file": "ai/sections/05-global-recoupling.md"
+    },
+    {
+      "section": "6",
+      "file": "ai/sections/06-endomorphism-algebras.md"
+    },
+    {
+      "section": "7",
+      "file": "ai/sections/07-duality-and-traces.md"
+    },
+    {
+      "section": "8",
+      "file": "ai/sections/08-braidings-twists-and-closures.md"
+    }
+  ],
+  "statement_page_checks": [
+    {
+      "statement": "remark 1A.2",
+      "compiled_page": 2,
+      "supplied_pdf_page": 2
+    },
+    {
+      "statement": "remark 1A.3",
+      "compiled_page": 2,
+      "supplied_pdf_page": 2
+    },
+    {
+      "statement": "remark 1C.1",
+      "compiled_page": 3,
+      "supplied_pdf_page": 3
+    },
+    {
+      "statement": "remark 1C.2",
+      "compiled_page": 3,
+      "supplied_pdf_page": 3
+    },
+    {
+      "statement": "remark 1C.3",
+      "compiled_page": 3,
+      "supplied_pdf_page": 3
+    },
+    {
+      "statement": "remark 1E.1",
+      "compiled_page": 4,
+      "supplied_pdf_page": 4
+    },
+    {
+      "statement": "definition 2B.1",
+      "compiled_page": 5,
+      "supplied_pdf_page": 5
+    },
+    {
+      "statement": "remark 2B.3",
+      "compiled_page": 5,
+      "supplied_pdf_page": 5
+    },
+    {
+      "statement": "definition 2C.1",
+      "compiled_page": 5,
+      "supplied_pdf_page": 6
+    },
+    {
+      "statement": "remark 2C.5",
+      "compiled_page": 6,
+      "supplied_pdf_page": 6
+    },
+    {
+      "statement": "remark 2C.6",
+      "compiled_page": 6,
+      "supplied_pdf_page": 6
+    },
+    {
+      "statement": "lemma 2C.7",
+      "compiled_page": 6,
+      "supplied_pdf_page": 6
+    },
+    {
+      "statement": "example 2C.8",
+      "compiled_page": 6,
+      "supplied_pdf_page": 6
+    },
+    {
+      "statement": "lemma 2C.10",
+      "compiled_page": 7,
+      "supplied_pdf_page": 7
+    },
+    {
+      "statement": "lemma 2D.1",
+      "compiled_page": 7,
+      "supplied_pdf_page": 7
+    },
+    {
+      "statement": "lemma 2D.3",
+      "compiled_page": 8,
+      "supplied_pdf_page": 8
+    },
+    {
+      "statement": "theorem 2D.5",
+      "compiled_page": 8,
+      "supplied_pdf_page": 8
+    },
+    {
+      "statement": "remark 2D.7",
+      "compiled_page": 8,
+      "supplied_pdf_page": 8
+    },
+    {
+      "statement": "lemma 2E.2",
+      "compiled_page": 8,
+      "supplied_pdf_page": 8
+    },
+    {
+      "statement": "theorem 2E.3",
+      "compiled_page": 9,
+      "supplied_pdf_page": 9
+    },
+    {
+      "statement": "proposition 2E.6",
+      "compiled_page": 9,
+      "supplied_pdf_page": 9
+    },
+    {
+      "statement": "proposition 2E.7",
+      "compiled_page": 9,
+      "supplied_pdf_page": 9
+    },
+    {
+      "statement": "remark 2E.8",
+      "compiled_page": 9,
+      "supplied_pdf_page": 9
+    },
+    {
+      "statement": "lemma 2E.9",
+      "compiled_page": 9,
+      "supplied_pdf_page": 9
+    },
+    {
+      "statement": "example 2E.11",
+      "compiled_page": 10,
+      "supplied_pdf_page": 10
+    },
+    {
+      "statement": "proposition 2F.1",
+      "compiled_page": 10,
+      "supplied_pdf_page": 10
+    },
+    {
+      "statement": "lemma 2F.4",
+      "compiled_page": 10,
+      "supplied_pdf_page": 10
+    },
+    {
+      "statement": "lemma 2F.5",
+      "compiled_page": 10,
+      "supplied_pdf_page": 10
+    },
+    {
+      "statement": "proposition 2F.6",
+      "compiled_page": 11,
+      "supplied_pdf_page": 11
+    },
+    {
+      "statement": "remark 2F.7",
+      "compiled_page": 11,
+      "supplied_pdf_page": 11
+    },
+    {
+      "statement": "proposition 2F.8",
+      "compiled_page": 11,
+      "supplied_pdf_page": 11
+    },
+    {
+      "statement": "remark 2F.10",
+      "compiled_page": 12,
+      "supplied_pdf_page": 12
+    },
+    {
+      "statement": "example 2F.11",
+      "compiled_page": 12,
+      "supplied_pdf_page": 12
+    },
+    {
+      "statement": "lemma 2G.1",
+      "compiled_page": 12,
+      "supplied_pdf_page": 12
+    },
+    {
+      "statement": "theorem 2G.2",
+      "compiled_page": 12,
+      "supplied_pdf_page": 12
+    },
+    {
+      "statement": "example 2G.3",
+      "compiled_page": 13,
+      "supplied_pdf_page": 13
+    },
+    {
+      "statement": "remark 2G.4",
+      "compiled_page": 13,
+      "supplied_pdf_page": 13
+    },
+    {
+      "statement": "example 3B.1",
+      "compiled_page": 13,
+      "supplied_pdf_page": 13
+    },
+    {
+      "statement": "theorem 3B.2",
+      "compiled_page": 13,
+      "supplied_pdf_page": 14
+    },
+    {
+      "statement": "definition 3C.1",
+      "compiled_page": 14,
+      "supplied_pdf_page": 14
+    },
+    {
+      "statement": "remark 3C.2",
+      "compiled_page": 14,
+      "supplied_pdf_page": 14
+    },
+    {
+      "statement": "lemma 3C.4",
+      "compiled_page": 14,
+      "supplied_pdf_page": 14
+    },
+    {
+      "statement": "proposition 3C.5",
+      "compiled_page": 15,
+      "supplied_pdf_page": 15
+    },
+    {
+      "statement": "example 3C.7",
+      "compiled_page": 15,
+      "supplied_pdf_page": 15
+    },
+    {
+      "statement": "example 3C.8",
+      "compiled_page": 15,
+      "supplied_pdf_page": 15
+    },
+    {
+      "statement": "proposition 3C.9",
+      "compiled_page": 16,
+      "supplied_pdf_page": 16
+    },
+    {
+      "statement": "proposition 3D.1",
+      "compiled_page": 16,
+      "supplied_pdf_page": 16
+    },
+    {
+      "statement": "remark 4A.1",
+      "compiled_page": 17,
+      "supplied_pdf_page": 17
+    },
+    {
+      "statement": "remark 4A.2",
+      "compiled_page": 17,
+      "supplied_pdf_page": 17
+    },
+    {
+      "statement": "lemma 4A.7",
+      "compiled_page": 18,
+      "supplied_pdf_page": 18
+    },
+    {
+      "statement": "lemma 4B.3",
+      "compiled_page": 18,
+      "supplied_pdf_page": 19
+    },
+    {
+      "statement": "lemma 4B.4",
+      "compiled_page": 19,
+      "supplied_pdf_page": 19
+    },
+    {
+      "statement": "lemma 4C.1",
+      "compiled_page": 20,
+      "supplied_pdf_page": 20
+    },
+    {
+      "statement": "lemma 4C.2",
+      "compiled_page": 20,
+      "supplied_pdf_page": 21
+    },
+    {
+      "statement": "proposition 4D.1",
+      "compiled_page": 21,
+      "supplied_pdf_page": 21
+    },
+    {
+      "statement": "example 4D.2",
+      "compiled_page": 22,
+      "supplied_pdf_page": 22
+    },
+    {
+      "statement": "example 4D.3",
+      "compiled_page": 22,
+      "supplied_pdf_page": 22
+    },
+    {
+      "statement": "lemma 4E.1",
+      "compiled_page": 22,
+      "supplied_pdf_page": 22
+    },
+    {
+      "statement": "proposition 4E.3",
+      "compiled_page": 22,
+      "supplied_pdf_page": 22
+    },
+    {
+      "statement": "example 4E.5",
+      "compiled_page": 23,
+      "supplied_pdf_page": 23
+    },
+    {
+      "statement": "example 4E.6",
+      "compiled_page": 24,
+      "supplied_pdf_page": 24
+    },
+    {
+      "statement": "lemma 4E.9",
+      "compiled_page": 24,
+      "supplied_pdf_page": 24
+    },
+    {
+      "statement": "theorem 4E.10",
+      "compiled_page": 25,
+      "supplied_pdf_page": 25
+    },
+    {
+      "statement": "example 4E.12",
+      "compiled_page": 25,
+      "supplied_pdf_page": 25
+    },
+    {
+      "statement": "example 4E.13",
+      "compiled_page": 25,
+      "supplied_pdf_page": 25
+    },
+    {
+      "statement": "proposition 4E.14",
+      "compiled_page": 26,
+      "supplied_pdf_page": 26
+    },
+    {
+      "statement": "remark 4E.15",
+      "compiled_page": 26,
+      "supplied_pdf_page": 26
+    },
+    {
+      "statement": "definition 5A.1",
+      "compiled_page": 26,
+      "supplied_pdf_page": 26
+    },
+    {
+      "statement": "proposition 5A.2",
+      "compiled_page": 27,
+      "supplied_pdf_page": 27
+    },
+    {
+      "statement": "example 5A.3",
+      "compiled_page": 27,
+      "supplied_pdf_page": 27
+    },
+    {
+      "statement": "proposition 5A.4",
+      "compiled_page": 28,
+      "supplied_pdf_page": 28
+    },
+    {
+      "statement": "definition 5B.6",
+      "compiled_page": 29,
+      "supplied_pdf_page": 29
+    },
+    {
+      "statement": "lemma 5B.7",
+      "compiled_page": 29,
+      "supplied_pdf_page": 29
+    },
+    {
+      "statement": "lemma 5B.8",
+      "compiled_page": 29,
+      "supplied_pdf_page": 29
+    },
+    {
+      "statement": "example 5B.9",
+      "compiled_page": 30,
+      "supplied_pdf_page": 30
+    },
+    {
+      "statement": "definition 5C.1",
+      "compiled_page": 30,
+      "supplied_pdf_page": 30
+    },
+    {
+      "statement": "lemma 5C.2",
+      "compiled_page": 30,
+      "supplied_pdf_page": 30
+    },
+    {
+      "statement": "lemma 5C.3",
+      "compiled_page": 31,
+      "supplied_pdf_page": 31
+    },
+    {
+      "statement": "proposition 5D.1",
+      "compiled_page": 31,
+      "supplied_pdf_page": 31
+    },
+    {
+      "statement": "theorem 5D.3",
+      "compiled_page": 32,
+      "supplied_pdf_page": 32
+    },
+    {
+      "statement": "remark 5D.5",
+      "compiled_page": 32,
+      "supplied_pdf_page": 32
+    },
+    {
+      "statement": "proposition 5D.6",
+      "compiled_page": 32,
+      "supplied_pdf_page": 32
+    },
+    {
+      "statement": "proposition 5D.7",
+      "compiled_page": 32,
+      "supplied_pdf_page": 32
+    },
+    {
+      "statement": "proposition 5E.1",
+      "compiled_page": 32,
+      "supplied_pdf_page": 32
+    },
+    {
+      "statement": "proposition 5E.3",
+      "compiled_page": 33,
+      "supplied_pdf_page": 33
+    },
+    {
+      "statement": "example 5E.4",
+      "compiled_page": 33,
+      "supplied_pdf_page": 33
+    },
+    {
+      "statement": "lemma 6A.1",
+      "compiled_page": 33,
+      "supplied_pdf_page": 33
+    },
+    {
+      "statement": "remark 6A.2",
+      "compiled_page": 33,
+      "supplied_pdf_page": 33
+    },
+    {
+      "statement": "lemma 6A.3",
+      "compiled_page": 34,
+      "supplied_pdf_page": 34
+    },
+    {
+      "statement": "proposition 6A.4",
+      "compiled_page": 34,
+      "supplied_pdf_page": 34
+    },
+    {
+      "statement": "example 6A.8",
+      "compiled_page": 34,
+      "supplied_pdf_page": 34
+    },
+    {
+      "statement": "example 6A.9",
+      "compiled_page": 35,
+      "supplied_pdf_page": 35
+    },
+    {
+      "statement": "lemma 6B.2",
+      "compiled_page": 35,
+      "supplied_pdf_page": 35
+    },
+    {
+      "statement": "lemma 6B.3",
+      "compiled_page": 35,
+      "supplied_pdf_page": 36
+    },
+    {
+      "statement": "example 6B.7",
+      "compiled_page": 36,
+      "supplied_pdf_page": 36
+    },
+    {
+      "statement": "lemma 6B.9",
+      "compiled_page": 37,
+      "supplied_pdf_page": 37
+    },
+    {
+      "statement": "theorem 6C.1",
+      "compiled_page": 37,
+      "supplied_pdf_page": 38
+    },
+    {
+      "statement": "proposition 6D.1",
+      "compiled_page": 39,
+      "supplied_pdf_page": 39
+    },
+    {
+      "statement": "remark 6D.3",
+      "compiled_page": 39,
+      "supplied_pdf_page": 39
+    },
+    {
+      "statement": "proposition 6D.4",
+      "compiled_page": 39,
+      "supplied_pdf_page": 39
+    },
+    {
+      "statement": "example 6D.5",
+      "compiled_page": 40,
+      "supplied_pdf_page": 40
+    },
+    {
+      "statement": "example 6D.6",
+      "compiled_page": 40,
+      "supplied_pdf_page": 40
+    },
+    {
+      "statement": "example 6E.3",
+      "compiled_page": 41,
+      "supplied_pdf_page": 41
+    },
+    {
+      "statement": "example 6E.4",
+      "compiled_page": 41,
+      "supplied_pdf_page": 41
+    },
+    {
+      "statement": "lemma 6F.1",
+      "compiled_page": 42,
+      "supplied_pdf_page": 42
+    },
+    {
+      "statement": "example 6F.2",
+      "compiled_page": 42,
+      "supplied_pdf_page": 42
+    },
+    {
+      "statement": "proposition 7A.1",
+      "compiled_page": 43,
+      "supplied_pdf_page": 43
+    },
+    {
+      "statement": "example 7A.2",
+      "compiled_page": 43,
+      "supplied_pdf_page": 43
+    },
+    {
+      "statement": "remark 7A.3",
+      "compiled_page": 43,
+      "supplied_pdf_page": 43
+    },
+    {
+      "statement": "lemma 7B.2",
+      "compiled_page": 44,
+      "supplied_pdf_page": 44
+    },
+    {
+      "statement": "proposition 7C.1",
+      "compiled_page": 44,
+      "supplied_pdf_page": 44
+    },
+    {
+      "statement": "proposition 7C.4",
+      "compiled_page": 45,
+      "supplied_pdf_page": 45
+    },
+    {
+      "statement": "example 7C.5",
+      "compiled_page": 45,
+      "supplied_pdf_page": 45
+    },
+    {
+      "statement": "proposition 7D.1",
+      "compiled_page": 46,
+      "supplied_pdf_page": 46
+    },
+    {
+      "statement": "remark 7D.5",
+      "compiled_page": 46,
+      "supplied_pdf_page": 46
+    },
+    {
+      "statement": "example 7D.6",
+      "compiled_page": 47,
+      "supplied_pdf_page": 47
+    },
+    {
+      "statement": "lemma 7E.1",
+      "compiled_page": 47,
+      "supplied_pdf_page": 47
+    },
+    {
+      "statement": "lemma 7E.2",
+      "compiled_page": 47,
+      "supplied_pdf_page": 47
+    },
+    {
+      "statement": "example 7E.5",
+      "compiled_page": 48,
+      "supplied_pdf_page": 48
+    },
+    {
+      "statement": "lemma 7E.6",
+      "compiled_page": 48,
+      "supplied_pdf_page": 48
+    },
+    {
+      "statement": "proposition 7E.7",
+      "compiled_page": 48,
+      "supplied_pdf_page": 48
+    },
+    {
+      "statement": "remark 7E.8",
+      "compiled_page": 48,
+      "supplied_pdf_page": 48
+    },
+    {
+      "statement": "lemma 7F.1",
+      "compiled_page": 49,
+      "supplied_pdf_page": 49
+    },
+    {
+      "statement": "example 7F.2",
+      "compiled_page": 49,
+      "supplied_pdf_page": 49
+    },
+    {
+      "statement": "example 7F.3",
+      "compiled_page": 50,
+      "supplied_pdf_page": 50
+    },
+    {
+      "statement": "proposition 7G.1",
+      "compiled_page": 50,
+      "supplied_pdf_page": 50
+    },
+    {
+      "statement": "example 7G.4",
+      "compiled_page": 50,
+      "supplied_pdf_page": 50
+    },
+    {
+      "statement": "example 7G.5",
+      "compiled_page": 51,
+      "supplied_pdf_page": 51
+    },
+    {
+      "statement": "example 8.1",
+      "compiled_page": 51,
+      "supplied_pdf_page": 51
+    },
+    {
+      "statement": "definition 8B.1",
+      "compiled_page": 52,
+      "supplied_pdf_page": 52
+    },
+    {
+      "statement": "lemma 8B.4",
+      "compiled_page": 52,
+      "supplied_pdf_page": 52
+    },
+    {
+      "statement": "theorem 8B.5",
+      "compiled_page": 52,
+      "supplied_pdf_page": 52
+    },
+    {
+      "statement": "example 8B.9",
+      "compiled_page": 53,
+      "supplied_pdf_page": 53
+    },
+    {
+      "statement": "example 8B.10",
+      "compiled_page": 53,
+      "supplied_pdf_page": 53
+    },
+    {
+      "statement": "example 8B.11",
+      "compiled_page": 53,
+      "supplied_pdf_page": 53
+    },
+    {
+      "statement": "proposition 8C.1",
+      "compiled_page": 54,
+      "supplied_pdf_page": 54
+    },
+    {
+      "statement": "example 8C.2",
+      "compiled_page": 54,
+      "supplied_pdf_page": 54
+    },
+    {
+      "statement": "lemma 8C.3",
+      "compiled_page": 55,
+      "supplied_pdf_page": 55
+    },
+    {
+      "statement": "example 8C.4",
+      "compiled_page": 55,
+      "supplied_pdf_page": 55
+    },
+    {
+      "statement": "proposition 8D.2",
+      "compiled_page": 55,
+      "supplied_pdf_page": 55
+    },
+    {
+      "statement": "lemma 8D.4",
+      "compiled_page": 56,
+      "supplied_pdf_page": 56
+    },
+    {
+      "statement": "example 8D.6",
+      "compiled_page": 57,
+      "supplied_pdf_page": 57
+    },
+    {
+      "statement": "example 8D.8",
+      "compiled_page": 57,
+      "supplied_pdf_page": 57
+    },
+    {
+      "statement": "example 8D.9",
+      "compiled_page": 57,
+      "supplied_pdf_page": 57
+    },
+    {
+      "statement": "proposition 8E.2",
+      "compiled_page": 58,
+      "supplied_pdf_page": 58
+    },
+    {
+      "statement": "example 8E.3",
+      "compiled_page": 58,
+      "supplied_pdf_page": 58
+    },
+    {
+      "statement": "proposition 8F.1",
+      "compiled_page": 58,
+      "supplied_pdf_page": 59
+    },
+    {
+      "statement": "example 8F.3",
+      "compiled_page": 59,
+      "supplied_pdf_page": 59
+    },
+    {
+      "statement": "lemma 8F.4",
+      "compiled_page": 59,
+      "supplied_pdf_page": 59
+    },
+    {
+      "statement": "example 8F.5",
+      "compiled_page": 59,
+      "supplied_pdf_page": 59
+    },
+    {
+      "statement": "lemma 8G.1",
+      "compiled_page": 60,
+      "supplied_pdf_page": 60
+    },
+    {
+      "statement": "example 8G.2",
+      "compiled_page": 60,
+      "supplied_pdf_page": 60
+    },
+    {
+      "statement": "example 8G.3",
+      "compiled_page": 61,
+      "supplied_pdf_page": 61
+    }
+  ],
+  "counts": {
+    "sections": 8,
+    "subsections": 46,
+    "statements": 153,
+    "theorems_lemmas_propositions": 76,
+    "proofs": 76,
+    "labels": 209,
+    "bibliography_entries": 53,
+    "diagram_occurrences": 523,
+    "math_spans": 2400
+  },
+  "checks": [
+    "Every numbered statement has its original number and exact source slice.",
+    "Every original label has a reading-edition anchor. All recorded label, section and statement pages match the corresponding PDF named destinations.",
+    "Every cited bibliography key resolves.",
+    "Every diagram occurrence has a source record and a reading-edition marker.",
+    "Every theorem, proposition and lemma has its exact proof source. Together the indexed proofs cover every proof environment.",
+    "Every protected math/citation/reference token survives the prose conversion.",
+    "All statement page links are checked against visible statement numbers in the compiled PDF.",
+    "Math spans are protected from Pandoc and retain TeX, with documented macro/drawing substitutions."
+  ],
+  "limits": [
+    "These are conversion checks, not a mathematical proof audit.",
+    "Handwritten reading guide and diagram explanations need review when the manuscript changes.",
+    "Compilation page pointers must be compared with the compiled PDF after revisions."
+  ]
+}

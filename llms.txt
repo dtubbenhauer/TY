@@ -1,0 +1,43 @@
+# The Tambara–Yamagami calculus and finite semigroups
+
+> Mathematical paper by Super Cao and Daniel Tubbenhauer. The literal Tambara–Yamagami red-square rule over a finite semigroup forces the semigroup to be a group. Restricting the square to a group ideal gives a calculus with invertible associators, explicit bases for diagram Hom spaces, local duality and a classification of the braidings of the constructed ambient category.
+
+The field is algebraically closed. In the multiplicity-one construction, the ideal A is abelian, N=|A| is nonzero in the field, and the input consists of a symmetric nondegenerate bicharacter and a scalar tau satisfying N tau² = 1. The local unit is the identity of A. Closure at that unit makes sense even when the red object has no ambient dual.
+
+## Start here
+
+- [AI reading guide](https://raw.githubusercontent.com/dtubbenhauer/TY/main/AI_README.md) — Precise results, proof route, conventions and worked examples.
+- [Complete reading text](https://raw.githubusercontent.com/dtubbenhauer/TY/main/ai/paper.md) — Searchable manuscript in section order with LaTeX mathematics.
+- [Source TeX](https://raw.githubusercontent.com/dtubbenhauer/TY/main/ai/source.tex) — Manuscript source with proofs, macros, citations and TikZ drawings.
+- [Source PDF](https://raw.githubusercontent.com/dtubbenhauer/TY/main/ai/source.pdf) — Typeset version for checking the diagrams.
+- [arXiv record](https://arxiv.org/abs/2609.28957) — Public preprint and version history.
+- [Numbered results in Lean](https://raw.githubusercontent.com/dtubbenhauer/TY/main/code/Lean/proof-map.md) — Paper numbers and Lean locations for the 76 lemmas, propositions and theorems.
+
+## Read individual sections
+
+- [1. Introduction](https://raw.githubusercontent.com/dtubbenhauer/TY/main/ai/sections/01-introduction.md) — Motivation, the construction and the scope of Lean verification in 1E.
+- [2. The black strand calculus](https://raw.githubusercontent.com/dtubbenhauer/TY/main/ai/sections/02-the-black-strand-calculus.md) — Semigroup-graded vector spaces, black tree bases, cocycles and duals.
+- [3. Adding the red strand](https://raw.githubusercontent.com/dtubbenhauer/TY/main/ai/sections/03-adding-the-red-strand.md) — Full-channel obstruction, the group ideal, the adjoined unit and the directed example.
+- [4. Local recoupling](https://raw.githubusercontent.com/dtubbenhauer/TY/main/ai/sections/04-local-recoupling.md) — Normal vertex bases, pentagons, Fourier matrix, local classification and Grothendieck-ring splitting.
+- [5. Global recoupling](https://raw.githubusercontent.com/dtubbenhauer/TY/main/ai/sections/05-global-recoupling.md) — Retraction to the ideal, fusion-tree pairs, the presentation and red tensor powers.
+- [6. Endomorphism algebras](https://raw.githubusercontent.com/dtubbenhauer/TY/main/ai/sections/06-endomorphism-algebras.md) — Adjacent projectors, Fourier channel operators, root blocks and simple modules. Read Example 6A.9 bottom to top.
+- [7. Duality and traces](https://raw.githubusercontent.com/dtubbenhauer/TY/main/ai/sections/07-duality-and-traces.md) — Local cups, pivotal signs, cup rotation, the second indicator and traces of diagram endomorphisms.
+- [8. Braidings, twists and closures](https://raw.githubusercontent.com/dtubbenhauer/TY/main/ai/sections/08-braidings-twists-and-closures.md) — All ambient braidings, their balancings, local ribbon structures and closed two-strand braids.
+- [References](https://raw.githubusercontent.com/dtubbenhauer/TY/main/ai/sections/09-references.md) — The manuscript bibliography.
+
+## Diagrams, indexing and provenance
+
+- [Diagram conventions](https://raw.githubusercontent.com/dtubbenhauer/TY/main/ai/diagrams.md) — Boundaries, projectors, matrix units and pivotal bends.
+- [Diagram source index](https://raw.githubusercontent.com/dtubbenhauer/TY/main/ai/diagram-index.md) — Drawing markers and source locations.
+- [Structured index](https://raw.githubusercontent.com/dtubbenhauer/TY/main/ai/index.json) — Statements, labels, sections and diagram invocations.
+- [Snapshot manifest](https://raw.githubusercontent.com/dtubbenhauer/TY/main/ai/manifest.json) — The source snapshot and checksums.
+- [Citation metadata](https://raw.githubusercontent.com/dtubbenhauer/TY/main/CITATION.cff) — Paper and repository authorship.
+
+## Optional
+
+- [Repository README](https://raw.githubusercontent.com/dtubbenhauer/TY/main/README.md) — Repository contents and reproduction instructions.
+- [Lean theorem index](https://raw.githubusercontent.com/dtubbenhauer/TY/main/code/Lean/THEOREMS.md) — Implementations, examples and proof dependencies.
+- [Lean assumptions and scope](https://raw.githubusercontent.com/dtubbenhauer/TY/main/code/Lean/ASSUMPTIONS.md) — Hypotheses, categorical models and external comparisons.
+- [Lean build instructions](https://raw.githubusercontent.com/dtubbenhauer/TY/main/code/Lean/README.md) — The pinned project, build commands and external client checks.
+- [Public verification](https://raw.githubusercontent.com/dtubbenhauer/TY/main/code/Lean/verification/public/README.md) — Current build, both example clients, axiom audit and kernel replay.
+- [Printed three-red examples](https://raw.githubusercontent.com/dtubbenhauer/TY/main/code/Lean/TYSemigroups/Examples/ComplexThreeRedDrawing.lean) — The two matrix-unit orientations in Examples 6A.9 and 6B.7.

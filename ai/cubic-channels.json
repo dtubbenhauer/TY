@@ -1,0 +1,89 @@
+{
+  "title": "The two orientation-sensitive three-red sandwiches",
+  "description": "Exact channel data and coefficients for the first diagrams in Examples 6A.9 and 6B.7.",
+  "provenance": {
+    "source": "source.tex",
+    "source_sha256": "fdab9d6b792b5d7643e413f4f15506fe5a635fbf1dda1604fd72e7c28f1fed4f",
+    "source_lines": [
+      3958,
+      3965
+    ],
+    "other_source_lines": [
+      4065,
+      4074
+    ],
+    "macro": "zchannels",
+    "macro_definition_line": 242,
+    "pdf": "source.pdf",
+    "proof_source": "../code/Lean/TYSemigroups/Examples/ComplexThreeRedDrawing.lean",
+    "namespace": "TYSemigroups.Examples.ComplexCyclic"
+  },
+  "conventions": {
+    "group": "A=<g | g^3=e>",
+    "unit": "e=1",
+    "zeta": "exp(2*pi*i/3)",
+    "chi": "chi(g^i,g^j)=zeta^(i*j)",
+    "word": "m tensor m tensor m",
+    "site_1": "L_x selects x on strands 1 and 2",
+    "site_2": "R_y selects y on strands 2 and 3",
+    "order": "layers run from the bottom input to the top output; the rightmost written operator acts first",
+    "matrix_unit": "M[a,c]=I^L_a P^L_c sends the left-comb channel c to a"
+  },
+  "sandwich_identity": "L_a R_b L_c = chi(a*c^(-1), b)/3 * M[a,c]",
+  "examples": [
+    {
+      "result": "6A.9",
+      "diagram": "D260",
+      "source_line": 3961,
+      "layers_bottom_to_top": [
+        [
+          1,
+          "1"
+        ],
+        [
+          2,
+          "g"
+        ],
+        [
+          1,
+          "g"
+        ]
+      ],
+      "input_left_channel": "1",
+      "output_left_channel": "g",
+      "coefficient": "zeta/3",
+      "matrix_unit": [
+        "g",
+        "1"
+      ],
+      "theorem": "example6A9_as_printed"
+    },
+    {
+      "result": "6B.7",
+      "diagram": "D280",
+      "source_line": 4067,
+      "layers_bottom_to_top": [
+        [
+          1,
+          "e"
+        ],
+        [
+          2,
+          "e"
+        ],
+        [
+          1,
+          "g"
+        ]
+      ],
+      "input_left_channel": "e",
+      "output_left_channel": "g",
+      "coefficient": "1/3",
+      "matrix_unit": [
+        "g",
+        "e"
+      ],
+      "theorem": "example6B7_as_printed"
+    }
+  ]
+}
