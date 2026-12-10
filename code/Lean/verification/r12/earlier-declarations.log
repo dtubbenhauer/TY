@@ -1,0 +1,20 @@
+'TYSemigroups.Diagram.IdealRelabelling.retractionComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TYSemigroups.Diagram.IdealRelabelling.retraction_localIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TYSemigroups.Diagram.IdealRelabelling.retraction_localIso_tensor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TYSemigroups.Diagram.IdealRelabelling.reducedRetraction_faithful' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TYSemigroups.Diagram.IdealRelabelling.reducedRetractionComparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TYSemigroups.Diagram.IdealRelabelling.reducedRetractionUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TYSemigroups.Diagram.FourStrandBlock.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TYSemigroups.Diagram.SixStrandPauli.five_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TYSemigroups.Diagram.RedCells.treeTranspose_matrixUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TYSemigroups.Diagram.RedCells.treeTranspose_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TYSemigroups.Diagram.RedCells.treeTranspose_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TYSemigroups.Diagram.ErasedWord.localGlobalDimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TYSemigroups.AdjoinedUnit.redEndEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TYSemigroups.AdjoinedUnit.redSquareIso' depends on axioms: [propext, Classical.choice, Quot.sound]

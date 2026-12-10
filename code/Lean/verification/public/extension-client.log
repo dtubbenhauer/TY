@@ -1,0 +1,16 @@
+✔ [2135/2136] Built Client
+Build completed successfully.
+'ExtensionClient.fourthPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtensionClient.fourthPower_oldUnit' depends on axioms: [propext, Quot.sound]
+'ExtensionClient.proper_no_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtensionClient.whole_empty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtensionClient.gChannelProjector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtensionClient.middleUnitOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtensionClient.negativeFourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtensionClient.complexExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtensionClient.complexAssociator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtensionClient.clockShiftSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtensionClient.bothBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtensionClient.distinguishesGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtensionClient.bareBlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RedPowerClient.bothComponents' depends on axioms: [propext, Classical.choice, Quot.sound]

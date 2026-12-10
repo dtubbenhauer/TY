@@ -1,0 +1,13 @@
+import TYSemigroups.BlackCocycleNormalization
+import TYSemigroups.TYDataExistence
+import TYSemigroups.VertexGaugeInvariants
+import TYSemigroups.DiagramIdempotents
+import TYSemigroups.ThreeStrandFullTwist
+#print axioms TYSemigroups.BlackCocycle.normalize_at_unit
+#print axioms TYSemigroups.BlackCocycle.normalize_cochain
+#print axioms TYSemigroups.TYBicharacter.normalizedData_nonempty_iff
+#print axioms TYSemigroups.VertexGauge.mixed_contraction_invariant
+#print axioms TYSemigroups.VertexGauge.unit_overlap_invariant
+#print axioms TYSemigroups.Diagram.positiveDiagram_idempotentComplete
+#print axioms TYSemigroups.Diagram.reducedDiagram_idempotentComplete
+#print axioms TYSemigroups.Diagram.ThreeRedBraid.fullTwist

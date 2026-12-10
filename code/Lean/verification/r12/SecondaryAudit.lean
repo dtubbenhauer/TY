@@ -1,0 +1,22 @@
+import TYSemigroups.IdealRetractionComparison
+import TYSemigroups.ReducedRetraction
+import TYSemigroups.FourStrandBlock
+import TYSemigroups.SixStrandPauli
+import TYSemigroups.RedCellTranspose
+import TYSemigroups.LocalGlobalDimension
+import TYSemigroups.AdjoinedUnitCategory
+open TYSemigroups TYSemigroups.Diagram
+#print axioms IdealRelabelling.retractionComparison
+#print axioms IdealRelabelling.retraction_localIso
+#print axioms IdealRelabelling.retraction_localIso_tensor
+#print axioms IdealRelabelling.reducedRetraction_faithful
+#print axioms IdealRelabelling.reducedRetractionComparison
+#print axioms IdealRelabelling.reducedRetractionUnit
+#print axioms FourStrandBlock.sandwich
+#print axioms SixStrandPauli.five_sites
+#print axioms RedCells.treeTranspose_matrixUnit
+#print axioms RedCells.treeTranspose_involutive
+#print axioms RedCells.treeTranspose_mul
+#print axioms ErasedWord.localGlobalDimension
+#print axioms AdjoinedUnit.redEndEquiv_apply
+#print axioms AdjoinedUnit.redSquareIso

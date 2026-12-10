@@ -1,0 +1,48 @@
+TYSemigroups.AdjoinedUnit.vecPlusTY_redPower_oldIso -> TYSemigroups.AdjoinedUnit.redPowerOldPaths -> TYSemigroups.AdjoinedUnit.oddRedOldPaths
+TYSemigroups.AdjoinedUnit.vecPlusTY_redPower_oldIso -> TYSemigroups.AdjoinedUnit.redPowerOldPaths -> TYSemigroups.AdjoinedUnit.evenRedOldPaths
+TYSemigroups.AdjoinedUnit.vecPlusTY_redPower_oldIso -> TYSemigroups.Diagram.additiveEvaluation_embedding
+TYSemigroups.AdjoinedUnit.vecPlusTY_isZero_iff -> TYSemigroups.AdjoinedUnit.vecPlusTY_finrank
+TYSemigroups.AdjoinedUnit.vecPlusTY_finrank -> TYSemigroups.Diagram.fixedComb_channel_card
+TYSemigroups.AdjoinedUnit.vecPlusTY_unit_support -> TYSemigroups.AdjoinedUnit.vecPlusTY_unit_obj
+TYSemigroups.AdjoinedUnit.vecPlusTY_redPower_isZero -> TYSemigroups.AdjoinedUnit.vecPlusTY_redPower_finrank -> TYSemigroups.AdjoinedUnit.vecPlusTY_finrank -> TYSemigroups.Diagram.fixedComb_channel_card
+TYSemigroups.AdjoinedUnit.vecPlusTYMonoidal -> TYSemigroups.AdjoinedUnit.splitMonoidal
+TYSemigroups.AdjoinedUnit.vecPlusTYMonoidal -> TYSemigroups.Diagram.ErasedWord.additiveEvaluationMonoidal
+TYSemigroups.AdjoinedUnit.vecPlusTY_tensor_map -> TYSemigroups.AdjoinedUnit.split_tensor_map
+TYSemigroups.AdjoinedUnit.vecPlusTY_tensor_map -> TYSemigroups.Diagram.ErasedWord.evaluation_tensor_map
+TYSemigroups.AdjoinedUnit.vecPlusTY_unit_map -> TYSemigroups.Diagram.ErasedWord.evaluation_unit_map
+TYSemigroups.AdjoinedUnit.split_tensor_map -> TYSemigroups.CompareTensorEquivalence.forward_tensor
+TYSemigroups.AdjoinedUnit.vecPlusTY_associator_eq_prescribed -> TYSemigroups.AdjoinedUnit.pairAssociator_eq_prescribed
+TYSemigroups.AdjoinedUnit.vecPlusTY_associator_eq_prescribed -> TYSemigroups.AdjoinedUnit.vecPlusTY_associator_map
+TYSemigroups.AdjoinedUnit.pairAssociator_eq_prescribed -> TYSemigroups.AdjoinedUnit.pairExtensionAssociator_square
+TYSemigroups.AdjoinedUnit.pairExtensionAssociator_square -> TYSemigroups.AdjoinedUnit.extensionAssociator_hom
+TYSemigroups.AdjoinedUnit.pairExtensionAssociator_onSplit -> TYSemigroups.AdjoinedUnit.restorePair_split
+TYSemigroups.AdjoinedUnit.pairExtensionAssociatorMap -> TYSemigroups.AdjoinedUnit.pairReassociateAt -> TYSemigroups.AdjoinedUnit.extensionAssociatorMap
+TYSemigroups.AdjoinedUnit.extensionAssociator_hom -> TYSemigroups.AdjoinedUnit.simpleAssociator_extensionMap -> TYSemigroups.AdjoinedUnit.simpleAssociator_extensionEntry
+TYSemigroups.AdjoinedUnit.extensionEntry -> TYSemigroups.Diagram.simpleAssociator
+TYSemigroups.AdjoinedUnit.newUnit_tree_overlap -> TYSemigroups.Diagram.simpleAssociator_overlap
+TYSemigroups.AdjoinedUnit.newUnit_tree_overlap -> TYSemigroups.AdjoinedUnit.associator_newUnit_entry
+TYSemigroups.AdjoinedUnit.associator_old_natural -> TYSemigroups.AdjoinedUnit.associator_old_entry
+TYSemigroups.AdjoinedUnit.old_tree_overlap -> TYSemigroups.AdjoinedUnit.associator_old_entry
+TYSemigroups.AdjoinedUnit.splitTensorIso_natural -> TYSemigroups.AdjoinedUnit.splitTensorIso_old_basis
+TYSemigroups.AdjoinedUnit.splitTensorIso_natural -> TYSemigroups.AdjoinedUnit.splitTensorIso_new_basis
+TYSemigroups.AdjoinedUnit.splitTensorIso -> TYSemigroups.AdjoinedUnit.oldTensorCopies
+TYSemigroups.AdjoinedUnit.splitTensorIso -> TYSemigroups.AdjoinedUnit.newTensorCopies
+TYSemigroups.Diagram.fixedCombIsBilimit -> TYSemigroups.Diagram.fixedComb
+TYSemigroups.Diagram.fixedCombIsoOfPaths -> TYSemigroups.Diagram.fixedComb -> TYSemigroups.Diagram.fixedComb._proof_13 -> TYSemigroups.Diagram.completeOn -> TYSemigroups.Diagram.FusionProjection.complete
+TYSemigroups.Diagram.OrderTwoDecompositions.example6E4_biproducts -> TYSemigroups.Diagram.OrderTwoDecompositions.threeRedIso -> TYSemigroups.Diagram.OrderTwoDecompositions.oddSumIso -> TYSemigroups.Diagram.fixedCombIsoOfPaths
+TYSemigroups.Diagram.OrderTwoDecompositions.example6E4_reduced_biproducts -> TYSemigroups.Diagram.OrderTwoDecompositions.reducedThreeRedIso -> TYSemigroups.Diagram.ErasedWord.redPowerRootIso -> TYSemigroups.Diagram.ErasedWord.rootIsoOfRepresentative
+TYSemigroups.Diagram.OrderTwoDecompositions.fourRedIso_centralProjectors -> TYSemigroups.Diagram.RedCells.rootIdempotent_even
+TYSemigroups.Diagram.RedDecomposition.oddConj_entry -> TYSemigroups.Diagram.RedBlocks.oddEquiv_entry
+TYSemigroups.Diagram.RedDecomposition.evenConj_entry -> TYSemigroups.Diagram.RedDecomposition.even_tree_entry -> TYSemigroups.Diagram.RedBlocks.evenEquiv_entry
+TYSemigroups.Diagram.RedDecomposition.evenConj_off -> TYSemigroups.Diagram.RedDecomposition.strand_hom_eq_zero
+TYSemigroups.Diagram.OrderTwoDecompositions.threeRedIso_clockShift -> TYSemigroups.Diagram.OrderTwoDecompositions.threeRedIso_pauli
+TYSemigroups.Diagram.OrderTwoDecompositions.threeRedIso_clockShift -> TYSemigroups.Diagram.OrderTwoDecompositions.threeRedIso_pauli -> TYSemigroups.Diagram.OrderTwoSmallBlocks.three_sites
+TYSemigroups.Diagram.AbsorptionComparison.comparison_eq_iff -> TYSemigroups.Diagram.AbsorptionComparison.comparison_eq_clock
+TYSemigroups.Diagram.AbsorptionComparison.comparison_eq_iff -> TYSemigroups.Diagram.BlackStrand.binary_clock_injective
+TYSemigroups.Diagram.AbsorptionComparison.close_on_channel -> TYSemigroups.Diagram.PivotalClosure.closePair_binaryProjector
+TYSemigroups.Diagram.AbsorptionComparison.equal_iff_closed_channels -> TYSemigroups.Diagram.strand_identity_ne_zero
+TYSemigroups.Examples.DoubledGroup.closed_channels_iff -> TYSemigroups.Diagram.AbsorptionComparison.equal_iff_closed_channels
+TYSemigroups.Examples.DoubledGroup.closed_channels_iff -> TYSemigroups.Examples.DoubledGroup.detects_first_coordinate -> TYSemigroups.Diagram.AbsorptionComparison.comparison_eq_iff
+TYSemigroups.Examples.DoubledGroup.forgetBit_not_full -> TYSemigroups.Examples.DoubledGroup.boundary_hom_zero
+TYSemigroups.Examples.DoubledGroup.boundary_hom_zero -> TYSemigroups.Diagram.fixedTreeBasis
+Verified 47 dependency paths.
