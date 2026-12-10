@@ -1,0 +1,10 @@
+name = "ty-extension-client"
+version = "0.1.0"
+defaultTargets = ["Client"]
+
+[[require]]
+name = "ty-semigroups"
+path = "../.."
+
+[[lean_lib]]
+name = "Client"

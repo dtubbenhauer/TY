@@ -1,0 +1,11 @@
+name = "ty-fourier-recognition-client"
+version = "0.1.0"
+defaultTargets = ["Client"]
+
+[[require]]
+name = "ty-semigroups"
+path = "../.."
+
+[[lean_lib]]
+name = "Client"
+roots = ["Client", "R13Targets"]
