@@ -1,0 +1,2 @@
+Rechecked identical external theorem record: Prod.swap.eq_1
+Kernel replay passed for 13648 safe, total declarations in 552 project modules, starting with external imports only. Skipped 44 compiler-generated partial recursion helpers. All 7243 distinct theorem declarations were replayed. Verified 36 identical repeated project theorem records and rechecked 1 independently emitted external theorem records.

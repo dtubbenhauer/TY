@@ -1,0 +1,15 @@
+✔ [3445/3459] Built TYSemigroups.CompareTensorEquivalence
+✔ [3446/3459] Built TYSemigroups.Examples.DoubledGroupAbsorption
+✔ [3447/3459] Built TYSemigroups.AdjoinedUnitAssociator
+✔ [3448/3459] Built TYSemigroups.FixedCombDecomposition
+✔ [3449/3459] Built TYSemigroups.ErasedFixedCombDecomposition
+✔ [3450/3459] Built TYSemigroups.Examples.OrderTwoPowerDecompositions
+✔ [3451/3459] Built TYSemigroups.Examples.OrderTwoErasedDecompositions
+✔ [3452/3459] Built TYSemigroups.RedDecompositionEntries
+✔ [3453/3459] Built TYSemigroups.AdjoinedUnitTensorComparison
+✔ [3454/3459] Built TYSemigroups.Examples.OrderTwoConjugatedPauli
+✔ [3455/3459] Built TYSemigroups.AdjoinedUnitOldChannels
+✔ [3456/3459] Built TYSemigroups.AdjoinedUnitMonoidal
+✔ [3457/3459] Built TYSemigroups.AdjoinedUnitPairAssociator
+✔ [3458/3459] Built TYSemigroups
+Build completed successfully.

@@ -1,0 +1,139 @@
+TYSemigroups.BlackAssociator.coefficient_isCocycle -> TYSemigroups.BlackAssociator.contract_pentagon
+TYSemigroups.BlackAssociator.coefficient_isCocycle -> TYSemigroups.BlackAssociator.fusion_change
+TYSemigroups.BlackAssociator.contract_pentagon -> TYSemigroups.Semigroupal.pentagon
+TYSemigroups.BlackAssociator.associatorClass_independent -> TYSemigroups.BlackAssociator.exists_change -> TYSemigroups.BlackAssociator.coefficient_change
+TYSemigroups.BlackPresentation.Weighted.homEquivRoutes -> TYSemigroups.BlackPresentation.Weighted.coordinates -> TYSemigroups.BlackPresentation.Weighted.raw_kills -> TYSemigroups.BlackPresentation.Weighted.Move.sound
+TYSemigroups.BlackPresentation.Weighted.homEquivRoutes -> TYSemigroups.BlackPresentation.Weighted.inverseMap -> TYSemigroups.BlackPresentation.Weighted.readRoute -> TYSemigroups.BlackPresentation.Weighted.readRoute._proof_1 -> TYSemigroups.BlackPresentation.Weighted.decorate
+TYSemigroups.BlackPresentation.Weighted.homEquivRoutes -> TYSemigroups.BlackPresentation.Weighted.relations
+TYSemigroups.BlackPresentation.Weighted.comb_normal_form -> TYSemigroups.BlackPresentation.Weighted.combScalar_injective -> TYSemigroups.BlackPresentation.total_injective -> TYSemigroups.BlackPresentation.total_at -> TYSemigroups.BlackPresentation.allRoutesEqual -> TYSemigroups.BlackPresentation.walk_comb
+TYSemigroups.BlackPresentation.Weighted.positivePresentationEquivalence -> TYSemigroups.BlackPresentation.Weighted.instCategoryObject -> TYSemigroups.BlackPresentation.Weighted.homEquivRoutes
+TYSemigroups.BlackPresentation.Weighted.positivePresentationEquivalence -> TYSemigroups.BlackPresentation.Weighted.evaluationEquivalence -> TYSemigroups.BlackPresentation.wordComparison
+TYSemigroups.BlackPresentation.Weighted.positivePresentationEquivalence -> TYSemigroups.Semigroupal.Equivalence.onSums -> TYSemigroups.Semigroupal.Comparison.onSums
+TYSemigroups.BlackPresentation.Weighted.tensor_diagram -> TYSemigroups.BlackPresentation.Weighted.juxtapose_weight
+TYSemigroups.BlackPresentation.Reduced.monoidalPresentationEquivalence -> TYSemigroups.BlackPresentation.Reduced.additiveEquivalence
+TYSemigroups.BlackPresentation.Reduced.additiveEquivalence -> TYSemigroups.BlackPresentation.Weighted.instCategoryObject -> TYSemigroups.BlackPresentation.Weighted.homEquivRoutes
+TYSemigroups.BlackPresentation.Reduced.strictConstraints -> TYSemigroups.BlackPresentation.Reduced.concat_coherence
+TYSemigroups.BlackPresentation.Reduced.tensorMap_diagram -> TYSemigroups.BlackPresentation.Weighted.juxtapose_weight
+TYSemigroups.BlackPresentation.Reduced.tensorMap_diagram -> TYSemigroups.BlackPresentation.Reduced.Reduction.forward_weight
+TYSemigroups.BlackPresentation.Reduced.erase_reduction -> TYSemigroups.BlackPresentation.Reduced.eraseWalk -> TYSemigroups.BlackPresentation.Reduced.eraseVertices
+TYSemigroups.BlackAssociator.semisimpleEquivalence -> TYSemigroups.BlackAssociator.semisimpleEquivalence._proof_3 -> TYSemigroups.BlackAssociator.realization_isEquivalence
+TYSemigroups.BlackAssociator.semisimpleEquivalence -> TYSemigroups.BlackAssociator.lineComparison
+TYSemigroups.BlackAssociator.exists_monoidal_equivalence -> TYSemigroups.BlackAssociator.semisimpleEquivalence
+TYSemigroups.BlackAssociator.exists_monoidal_equivalence -> TYSemigroups.Semigroupal.Equivalence.coreMonoidal
+TYSemigroups.BlackAssociator.exists_monoidal_equivalence -> TYSemigroups.BlackAssociator.normalizedVertices_normalized -> TYSemigroups.BlackCocycle.normalize_at_unit
+TYSemigroups.BlackGraded.Gauge.gradedEquivalence_iff -> TYSemigroups.BlackGraded.Gauge.class_eq_of_gradedEquivalence
+TYSemigroups.BlackGraded.Gauge.class_eq_of_gradedEquivalence -> TYSemigroups.BlackGraded.Gauge.indexUnique -> TYSemigroups.BlackGraded.Gauge.indexUnique._proof_1 -> TYSemigroups.BlackGraded.Gauge.one_summand_map
+TYSemigroups.BlackGraded.Gauge.class_eq_of_gradedEquivalence -> TYSemigroups.BlackGraded.Gauge.tensoratorCoefficient -> TYSemigroups.BlackGraded.Gauge.singletonIsoScalar
+TYSemigroups.BlackGraded.Gauge.gradedMonoidalEquivalence_iff -> TYSemigroups.BlackGraded.Gauge.gradedMonoidalEquivalence_with_labels_iff -> TYSemigroups.Semigroupal.Equivalence.coreMonoidal
+TYSemigroups.BlackGraded.Duality.tensorUnit_iff -> TYSemigroups.BlackGraded.Duality.unitFromIdentity
+TYSemigroups.BlackGraded.Duality.tensorUnit_iff -> TYSemigroups.BlackGraded.Gauge.degree_eq_of_singleton_iso
+TYSemigroups.BlackGraded.Duality.line_hasDual_iff -> TYSemigroups.BlackGraded.Duality.nonunit_no_pairing
+TYSemigroups.BlackGraded.Duality.line_hasDual_iff -> TYSemigroups.BlackGraded.Duality.exactPair
+TYSemigroups.BlackGraded.Duality.exactPair -> TYSemigroups.BlackGraded.Duality.exactPair._proof_2 -> TYSemigroups.BlackGraded.Duality.epsilon_inv
+TYSemigroups.BlackGraded.Powers.powerBlocks -> TYSemigroups.BlackGraded.Powers.degreeTupleEquiv
+TYSemigroups.BlackGraded.Powers.power_finrank -> TYSemigroups.BlackGraded.Powers.powerBlocks
+TYSemigroups.BlackGraded.Powers.treePair_mul -> TYSemigroups.BlackGraded.Powers.inclusion_projection
+TYSemigroups.BlackPresentation.additiveBraidingEquiv -> TYSemigroups.Semigroupal.braidingOnSumsEquiv -> TYSemigroups.Semigroupal.braidingOnSumsEquiv._proof_7 -> TYSemigroups.Semigroupal.Crossing.onSums_entries
+TYSemigroups.BlackPresentation.crossing_fuse_split -> TYSemigroups.BlackPresentation.Weighted.evaluation_diagram
+TYSemigroups.BlackPresentation.crossing_fuse_split -> TYSemigroups.Semigroupal.Equivalence.pull_app
+TYSemigroups.BlackPresentation.crossing_fuse_split -> TYSemigroups.BlackPresentation.crossingPath
+TYSemigroups.BlackPresentation.reducedBraidingEquiv -> TYSemigroups.BlackGraded.Crossings.gradedBraidingEquiv
+TYSemigroups.FusionSemisimplicity.Grothendieck.redSquare_of_grothendieck -> TYSemigroups.FusionSemisimplicity.redSquare_splits -> TYSemigroups.FusionSemisimplicity.Factors.coproduct -> TYSemigroups.FusionSemisimplicity.Factors.desc_unique
+TYSemigroups.FusionSemisimplicity.Grothendieck.redSquare_of_grothendieck -> TYSemigroups.FusionSemisimplicity.redSquare_splits -> TYSemigroups.FusionSemisimplicity.Factors.exists_mono
+TYSemigroups.FusionSemisimplicity.Grothendieck.redSquare_of_grothendieck -> TYSemigroups.FusionSemisimplicity.Grothendieck.factors_of_class -> TYSemigroups.FusionSemisimplicity.Grothendieck.multiplicity_sum -> TYSemigroups.FusionSemisimplicity.Factors.unique
+TYSemigroups.FusionSemisimplicity.Grothendieck.redSquare_of_grothendieck -> TYSemigroups.FusionSemisimplicity.Grothendieck.factors_of_class -> TYSemigroups.FusionSemisimplicity.Grothendieck.multiplicity -> TYSemigroups.FusionSemisimplicity.Grothendieck.multiplicity._proof_2 -> TYSemigroups.FusionSemisimplicity.Grothendieck.factors_exact -> TYSemigroups.FusionSemisimplicity.Factors.extension
+TYSemigroups.FusionSemisimplicity.Grothendieck.redSquare_of_grothendieck -> TYSemigroups.FusionSemisimplicity.Grothendieck.factors_of_class -> TYSemigroups.FusionSemisimplicity.Grothendieck.multiplicity
+TYSemigroups.FusionSemisimplicity.tensor_closed_of_grothendieck -> TYSemigroups.FusionSemisimplicity.Grothendieck.redSquare_of_grothendieck
+TYSemigroups.BlackAssociator.blackClass_eq_one -> TYSemigroups.BlackAssociator.coefficient_eq_absorption_coboundary -> TYSemigroups.BlackAssociator.pentagon_black_black_black_red
+TYSemigroups.BlackAssociator.pentagon_black_black_black_red -> TYSemigroups.BlackAssociator.contract_pentagon
+TYSemigroups.BlackAssociator.oneRedCharacter_retraction -> TYSemigroups.BlackAssociator.oneRedCharacter_mul_left
+TYSemigroups.BlackAssociator.oneRedCharacter_retraction -> TYSemigroups.BlackAssociator.oneRedCharacter_mul_right
+TYSemigroups.BlackAssociator.oneRedCharacter_mul_left -> TYSemigroups.BlackAssociator.contract_pentagon
+TYSemigroups.BlackAssociator.oneRedCharacter_mul_right -> TYSemigroups.BlackAssociator.contract_pentagon
+TYSemigroups.BlackAssociator.coefficient_absorptionNormalizedVertices -> TYSemigroups.BlackAssociator.absorptionCoefficient_normalized
+TYSemigroups.BlackAssociator.coefficient_absorptionNormalizedVertices -> TYSemigroups.BlackAssociator.coefficient_eq_absorption_coboundary
+TYSemigroups.ThreeRedExtraction.associatorMatrix_inverse -> TYSemigroups.ThreeRedExtraction.block_inverse -> TYSemigroups.ThreeRedExtraction.block_comp
+TYSemigroups.DirectedReassociation.pentagon_iff -> TYSemigroups.DirectedReassociation.associator_pentagon
+TYSemigroups.DirectedReassociation.pentagon_iff -> TYSemigroups.DirectedReassociation.sq_eq_one_of_four_red_pentagon
+TYSemigroups.DirectedReassociation.associator_pentagon -> TYSemigroups.DirectedReassociation.coefficient_pentagon
+TYSemigroups.DirectedReassociation.associator_pentagon -> TYSemigroups.DirectedReassociation.associator_pair
+TYSemigroups.DirectedReassociation.four_red_not_iso -> TYSemigroups.DirectedReassociation.four_red_multiplicities
+TYSemigroups.Diagram.FourStrandBlock.pairUnit_from_projectors -> TYSemigroups.Diagram.FourStrandBlock.sandwich_pair_trees
+TYSemigroups.Diagram.FourStrandBlock.pairUnit_from_projectors -> TYSemigroups.Diagram.FourStrandBlock.sandwich_pair_trees -> TYSemigroups.Diagram.FourStrandBlock.pairUnit_eq_fixedPair -> TYSemigroups.Diagram.FourStrandBlock.comb_split_eq_J
+TYSemigroups.Diagram.FourStrandBlock.pairUnit_from_projectors -> TYSemigroups.Diagram.FourStrandBlock.sandwich_pair_trees -> TYSemigroups.Diagram.FourStrandBlock.pairUnit_eq_fixedPair -> TYSemigroups.Diagram.FourStrandBlock.comb_fuse_eq_Q
+TYSemigroups.Diagram.RedPowerTrace.ambientClosure_eq_weighted_trace -> TYSemigroups.Diagram.RedPowerTrace.scalar_eq_weighted_trace -> TYSemigroups.Diagram.RedPowerTrace.scalar_matrixUnit
+TYSemigroups.Diagram.RedPowerTrace.ambientClosure_eq_weighted_trace -> TYSemigroups.Diagram.RedPowerTrace.ambientClosure_eq_scalar -> TYSemigroups.PivotalTrace.right
+TYSemigroups.Diagram.RedPowerTrace.scalar_eq_weighted_trace -> TYSemigroups.Diagram.RedCells.allBlocks_matrixUnit
+TYSemigroups.Diagram.RedPowerTrace.scalar_rootProjector -> TYSemigroups.Diagram.RedCells.rootIdempotent_even
+TYSemigroups.BlackAssociator.classification_iff -> TYSemigroups.BlackAssociator.semisimpleEquivalence
+TYSemigroups.BlackAssociator.classification_iff -> TYSemigroups.BlackGraded.Gauge.gradedEquivalence_iff
+TYSemigroups.ThreeRedExtraction.associator_from_grothendieck -> TYSemigroups.FusionSemisimplicity.Grothendieck.redSquare_of_grothendieck
+TYSemigroups.ThreeRedExtraction.associator_from_grothendieck -> TYSemigroups.ThreeRedExtraction.associatorMatrix_inverse
+TYSemigroups.BlackGraded.Duality.rigid_iff -> TYSemigroups.BlackGraded.Duality.unitSupportedDuals
+TYSemigroups.BlackGraded.Duality.rigid_iff -> TYSemigroups.BlackGraded.Duality.unitSupportedDuals -> TYSemigroups.Semigroupal.UnitData.sumExactPairing
+TYSemigroups.BlackGraded.Powers.existsUnique_column -> TYSemigroups.Diagram.RedCells.exists_simple_column
+TYSemigroups.BlackGraded.Powers.existsUnique_column -> TYSemigroups.BlackGraded.Powers.complete
+TYSemigroups.BlackGraded.Powers.column_simple -> TYSemigroups.BlackGraded.Powers.columnCoordinates_smul
+TYSemigroups.BlackAssociator.exists_normalVertices -> TYSemigroups.BlackAssociator.leftChannel_scaledSquare -> TYSemigroups.BlackAssociator.pentagon_black_black_red_red
+TYSemigroups.BlackAssociator.exists_normalVertices -> TYSemigroups.BlackAssociator.rightChannel_normalRightAbsorption -> TYSemigroups.BlackAssociator.rightChannel_constant -> TYSemigroups.BlackAssociator.pentagon_black_red_red_black
+TYSemigroups.BlackAssociator.exists_normalVertices -> TYSemigroups.BlackAssociator.pentagon_red_red_black_black
+TYSemigroups.BlackAssociator.pentagon_black_black_red_red -> TYSemigroups.BlackAssociator.contract_pentagon
+TYSemigroups.BlackAssociator.pentagon_red_red_black_black -> TYSemigroups.BlackAssociator.rightChannel_change
+TYSemigroups.BlackGraded.Powers.treeBasis_apply -> TYSemigroups.BlackGraded.Powers.treePair_single
+TYSemigroups.BlackGraded.Powers.right_action -> TYSemigroups.BlackGraded.Powers.treeTranspose_pair
+TYSemigroups.BlackGraded.Powers.cellFactorization_tmul -> TYSemigroups.BlackGraded.Powers.cellFactorization_pair
+TYSemigroups.TYChannels.component -> TYSemigroups.TYChannels.component_all
+TYSemigroups.TYChannels.component_all -> TYSemigroups.ChannelAssociator.component_pentagon
+TYSemigroups.ChannelAssociator.component_pentagon -> TYSemigroups.RecouplingPaths.projection_pentagon
+TYSemigroups.ChannelAssociator.component_pentagon -> TYSemigroups.ChannelAssociator.fusion_change
+TYSemigroups.TYChannels.component_all -> TYSemigroups.TYChannels.different
+TYSemigroups.TYChannels.component_all -> TYSemigroups.TYChannels.same
+TYSemigroups.TYChannels.component_all -> TYSemigroups.TYChannels.resolve
+TYSemigroups.TYChannels.component_all -> TYSemigroups.TYChannels.entry_zero
+TYSemigroups.TYChannels.component -> TYSemigroups.VertexGauge.RawCoefficients.sumMiddle_eq_sum
+TYSemigroups.BlackGraded.Powers.OrderTwo.group_blocks -> TYSemigroups.BlackGraded.Powers.OrderTwo.twoBlocks -> TYSemigroups.BlackGraded.Powers.powerBlocks
+TYSemigroups.BlackGraded.Powers.OrderTwo.group_blocks -> TYSemigroups.BlackGraded.Powers.OrderTwo.group_sizes -> TYSemigroups.BlackGraded.Powers.group_count
+TYSemigroups.BlackGraded.Powers.OrderTwo.idempotent_blocks -> TYSemigroups.BlackGraded.Powers.OrderTwo.idempotent_unit_size
+TYSemigroups.BlackGraded.Powers.OrderTwo.idempotent_blocks -> TYSemigroups.BlackGraded.Powers.OrderTwo.idempotent_blocks._proof_10 -> TYSemigroups.BlackGraded.Powers.OrderTwo.idempotent_sizes -> TYSemigroups.BlackGraded.Powers.total_count
+TYSemigroups.BlackGraded.Duality.turnedMerge -> TYSemigroups.Pivotal.mate
+TYSemigroups.BlackGraded.Duality.turnedMerge -> TYSemigroups.Pivotal.nested -> TYSemigroups.tensorExactPairing
+TYSemigroups.BlackGraded.Duality.unitLine_closures -> TYSemigroups.BlackGraded.Duality.pivotComponent
+TYSemigroups.TYChannels.raw_component -> TYSemigroups.TYChannels.component
+TYSemigroups.TYChannels.raw_component -> TYSemigroups.TYChannels.raw_entry -> TYSemigroups.TYChannels.raw_scalar
+TYSemigroups.TYChannels.raw_scalar -> TYSemigroups.BlackAssociator.middleChannel_change
+TYSemigroups.TYChannels.raw_scalar -> TYSemigroups.ThreeRedExtraction.associatorMatrix_entry
+TYSemigroups.TYChannels.exists_categorical_fourier_data -> TYSemigroups.TYChannels.raw_component
+TYSemigroups.TYChannels.exists_categorical_fourier_data -> TYSemigroups.TYChannels.raw_component -> TYSemigroups.TYChannels.component -> TYSemigroups.TYChannels.component_all -> TYSemigroups.ChannelAssociator.component_pentagon
+TYSemigroups.TYChannels.exists_categorical_fourier_data -> TYSemigroups.TYChannels.exists_fourier_vertices -> TYSemigroups.BlackAssociator.exists_normalVertices
+TYSemigroups.TYChannels.exists_categorical_fourier_data -> TYSemigroups.ThreeRedExtraction.associatorMatrix_isUnit
+TYSemigroups.TYChannels.exists_categorical_fourier_data -> TYSemigroups.normalizedSolutions_iff
+TYSemigroups.FusionSemisimplicity.Grothendieck.comm_and_order_of_grothendieck -> TYSemigroups.FusionSemisimplicity.Grothendieck.redSquare_of_grothendieck -> TYSemigroups.FusionSemisimplicity.redSquare_splits
+TYSemigroups.FusionSemisimplicity.Grothendieck.comm_and_order_of_grothendieck -> TYSemigroups.TYChannels.comm_and_order
+TYSemigroups.BlackGraded.Duality.unitGroupPivot -> TYSemigroups.BlackGraded.Duality.unitGroupPivot._proof_4 -> TYSemigroups.BlackGraded.Duality.merge_pivot
+TYSemigroups.BlackGraded.Duality.merge_pivot -> TYSemigroups.BlackGraded.Duality.doubleTurn_merge
+TYSemigroups.BlackGraded.Duality.doubleTurn_merge -> TYSemigroups.BlackGraded.Duality.turnedMerge
+TYSemigroups.BlackGraded.Duality.unitGroupPivot_spherical -> TYSemigroups.BlackGraded.Duality.unitGroupPivot_dimensions -> TYSemigroups.BlackGraded.Duality.unitLine_closures
+TYSemigroups.BlackGraded.Powers.OrderTwo.cyclic_crossing -> TYSemigroups.BlackPresentation.crossing_fuse_split
+TYSemigroups.BlackGraded.Powers.OrderTwo.idempotent_crossing -> TYSemigroups.BlackPresentation.crossing_fuse_split
+TYSemigroups.BlackGraded.Powers.OrderTwo.idempotent_no_dual -> TYSemigroups.BlackGraded.Duality.nonunit_no_pairing
+TYSemigroups.TYChannels.exists_unital_categorical_fourier_data -> TYSemigroups.BlackAssociator.exists_unital_normal_basis
+TYSemigroups.TYChannels.exists_unital_categorical_fourier_data -> TYSemigroups.TYChannels.raw_component
+TYSemigroups.BlackAssociator.exists_unital_normal_basis -> TYSemigroups.BlackAssociator.exists_normalUnitVertices -> TYSemigroups.BlackAssociator.unitVertices_normalRightAbsorption
+TYSemigroups.BlackAssociator.exists_unital_normal_basis -> TYSemigroups.BlackAssociator.exists_normalUnitVertices -> TYSemigroups.BlackAssociator.unitVertices_normalRightAbsorption -> TYSemigroups.BlackAssociator.unit_rightChannel
+TYSemigroups.FusionSemisimplicity.Grothendieck.unit_of_grothendieck -> TYSemigroups.FusionSemisimplicity.Factors.exists_mono
+TYSemigroups.BlackGraded.UnitSupport.monoidalForget -> TYSemigroups.BlackGraded.UnitSupport.comparison -> TYSemigroups.Semigroupal.Comparison.onSums
+TYSemigroups.TYChannels.Realization.automaticRigid -> TYSemigroups.TYChannels.Realization.automaticRigid._proof_6 -> TYSemigroups.TYChannels.dualPattern -> TYSemigroups.TYChannels.simplePair -> TYSemigroups.TYChannels.simplePair._proof_1 -> TYSemigroups.TYChannels.red_selfDual
+TYSemigroups.TYChannels.Realization.automaticRigid -> TYSemigroups.TYChannels.Realization.automaticRigid._proof_6 -> TYSemigroups.TYChannels.dualPattern -> TYSemigroups.exactPairingBiproduct
+TYSemigroups.TYChannels.red_selfDual -> TYSemigroups.TYChannels.exists_fourier_vertices
+TYSemigroups.TYChannels.red_selfDual -> TYSemigroups.SimpleSnake.exactPair_of_overlap -> TYSemigroups.SimpleSnake.exactPair_of_nonzero -> TYSemigroups.SimpleSnake.slide
+TYSemigroups.FusionSemisimplicity.Grothendieck.sumSubcategoryRigid -> TYSemigroups.FusionSemisimplicity.Grothendieck.sumSubcategoryRigid._proof_2 -> TYSemigroups.FusionSemisimplicity.Grothendieck.sumDual_decomposition -> TYSemigroups.TYChannels.dualPattern
+TYSemigroups.FusionSemisimplicity.Grothendieck.sumSubcategoryRigid -> TYSemigroups.FusionSemisimplicity.Grothendieck.sumSubcategoryRigid._proof_1 -> TYSemigroups.FusionSemisimplicity.Grothendieck.sumSubcategoryMonoidal -> TYSemigroups.FusionSemisimplicity.Grothendieck.unit_of_grothendieck
+TYSemigroups.FusionSemisimplicity.Grothendieck.sumSubcategoryRigid -> TYSemigroups.FusionSemisimplicity.Grothendieck.sumSubcategoryRigid._proof_2 -> TYSemigroups.FusionSemisimplicity.Grothendieck.sumDual_decomposition -> TYSemigroups.FusionSemisimplicity.Grothendieck.redSquare_of_grothendieck
+TYSemigroups.FusionSemisimplicity.Grothendieck.sumSubcategoryMonoidal -> TYSemigroups.FusionSemisimplicity.tensor_closed_of_grothendieck
+TYSemigroups.TYChannels.Realization.nonempty_iff -> TYSemigroups.TYChannels.Realization.necessary -> TYSemigroups.TYChannels.comm_and_order
+TYSemigroups.TYChannels.Realization.nonempty_iff -> TYSemigroups.TYChannels.Realization.diagram
+TYSemigroups.TYChannels.Realization.nonempty_iff -> TYSemigroups.TYBicharacter.normalizedData_nonempty_iff
+TYSemigroups.TYChannels.Realization.blackGroupEquiv -> TYSemigroups.TYChannels.Realization.blackLabel_bijective -> TYSemigroups.TYChannels.Realization.labelMap_red
+TYSemigroups.TYChannels.Realization.blackGroupEquiv -> TYSemigroups.TYChannels.Realization.blackLabel_bijective -> TYSemigroups.TYChannels.Realization.labelMap_bijective -> TYSemigroups.TYChannels.Realization.simple_label
+TYSemigroups.TYChannels.Realization.blackGroupEquiv -> TYSemigroups.TYChannels.Realization.blackLabel_mul
+Verified 138 project dependency paths.

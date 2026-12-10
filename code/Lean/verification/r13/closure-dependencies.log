@@ -1,0 +1,25 @@
+TYSemigroups.Diagram.Hopf.link -> TYSemigroups.PivotalTrace.right
+TYSemigroups.Diagram.Hopf.link -> TYSemigroups.Diagram.Hopf.monodromy
+TYSemigroups.Diagram.Hopf.monodromy -> TYSemigroups.Diagram.Braiding.localRestrictionEquiv
+TYSemigroups.Diagram.Hopf.link_red_red -> TYSemigroups.Diagram.Hopf.trace_channel
+TYSemigroups.Diagram.Hopf.link_red_red -> TYSemigroups.Diagram.Hopf.trace_channel -> TYSemigroups.Diagram.ErasedWord.simpleFusion_cancel
+TYSemigroups.Diagram.Hopf.link_red_red -> TYSemigroups.Diagram.Hopf.red_red -> TYSemigroups.Diagram.Hopf.monodromy_expansion -> TYSemigroups.Diagram.Hopf.monodromy_on_split -> TYSemigroups.Diagram.Hopf.crossing_on_split
+TYSemigroups.Diagram.Hopf.black_transparent_iff -> TYSemigroups.Diagram.Hopf.transparent_iff_simple -> TYSemigroups.Diagram.ErasedWord.ambientSimpleResolution
+TYSemigroups.Examples.HopfMatrix.transparent_iff_sum_of_units -> TYSemigroups.Diagram.Hopf.transparent_iff_biproduct -> TYSemigroups.Diagram.ErasedWord.exists_simple_biproduct
+TYSemigroups.Diagram.BraidClosure.closePair_eq_trace -> TYSemigroups.Diagram.PivotalClosure.closePair_binaryProjector
+TYSemigroups.Diagram.BraidClosure.hopf_eq_two -> TYSemigroups.Diagram.Hopf.link_red_red -> TYSemigroups.Diagram.Hopf.trace_channel
+TYSemigroups.Diagram.BraidClosure.braidPower -> TYSemigroups.Diagram.Braiding.redCrossingUnit
+TYSemigroups.Diagram.BraidClosure.power_expansion -> TYSemigroups.Diagram.Braiding.redCrossingUnit_inv_eq_sum
+TYSemigroups.Diagram.BraidClosure.value -> TYSemigroups.Diagram.RedPowerTrace.scalar -> TYSemigroups.Diagram.RedPowerTrace.localScalar -> TYSemigroups.PivotalTrace.rightLinear -> TYSemigroups.PivotalTrace.right
+TYSemigroups.Diagram.BraidClosure.closure_eq_value -> TYSemigroups.Diagram.RedPowerTrace.ambientClosure_eq_scalar
+TYSemigroups.Diagram.BraidClosure.value_mod_four -> TYSemigroups.Diagram.BraidClosure.value_eq -> TYSemigroups.Diagram.BraidClosure.power_expansion
+TYSemigroups.Diagram.BraidClosure.value_mod_four -> TYSemigroups.TYBicharacter.Refinement.q_pow_four
+TYSemigroups.Diagram.BraidClosure.trefoil_diagram -> TYSemigroups.Diagram.BraidClosure.framedValue_eq -> TYSemigroups.Diagram.BraidClosure.twistFirst_eq -> TYSemigroups.Diagram.Braiding.balance_red
+TYSemigroups.Diagram.BraidClosure.trefoil_diagram -> TYSemigroups.Diagram.BraidClosure.trefoil_zeroFramed -> TYSemigroups.Diagram.BraidClosure.value_mod_four -> TYSemigroups.Diagram.BraidClosure.value_eq -> TYSemigroups.Diagram.BraidClosure.power_expansion
+TYSemigroups.QuadraticCoordinates.existsUnique_formula -> TYSemigroups.QuadraticCoordinates.refinementEquiv
+TYSemigroups.QuadraticCoordinates.refinementEquiv -> TYSemigroups.TYBicharacter.characterEquiv
+TYSemigroups.QuadraticCoordinates.refinement -> TYSemigroups.QuadraticCoordinates.formula
+TYSemigroups.QuadraticCoordinates.diagramEquiv -> TYSemigroups.Diagram.Braiding.diagramBraidingEquiv
+TYSemigroups.QuadraticCoordinates.coordinate_red_crossing -> TYSemigroups.Diagram.Braiding.redCrossing_eq_sum
+TYSemigroups.QuadraticCoordinates.coordinate_red_twist -> TYSemigroups.Diagram.Braiding.balance_red
+TYSemigroups.Examples.KleinRibbon.trefoil_table -> TYSemigroups.Diagram.BraidClosure.trefoil_zeroFramed -> TYSemigroups.Diagram.BraidClosure.value_mod_four -> TYSemigroups.Diagram.BraidClosure.value_eq -> TYSemigroups.Diagram.BraidClosure.power_expansion

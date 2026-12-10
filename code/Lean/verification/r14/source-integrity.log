@@ -1,0 +1,10 @@
+Unchanged r13 library modules 490
+New r14 library modules 39
+Root directly imports all 529 library modules.
+55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea lean-toolchain
+e1bd0bbc287c880cee089e132a92f4f02d95f81765e9a120caa5bead2c4e4157 lake-manifest.json
+9222ba81da8c7881a3ffae27b1e35b9d7a7970573678b8c73c41ac56e4f1770d lakefile.toml
+01b9cf49c708147a338151c38bbe436a9a3d26600a203831a25c1c9812fb880a scripts/CheckAxioms.lean
+R13 OpenTargets.lean and independent client R13Targets.lean are byte-identical.
+New library sources contain no sorry, admit, axiom, native_decide or unsafe declaration.
+Local file links in README.md, THEOREMS.md and PAPER_AUDIT.md resolve.

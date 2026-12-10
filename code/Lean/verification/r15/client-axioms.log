@@ -1,0 +1,12 @@
+'PaperReleaseClient.negative_cubic_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperReleaseClient.positive_quartic_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperReleaseClient.two_fourier_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperReleaseClient.corrected_source_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperReleaseClient.fourth_row_other_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperReleaseClient.negative_cubic_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperReleaseClient.Classification.double_labels_mod_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperReleaseClient.Classification.double_labels_not_autoequivalence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperReleaseClient.Classification.original_red_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperReleaseClient.inequivalent_three_label_twists' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,44 @@
+r11 verification (22 November 2026)
+
+Lean 4.19.0 (commit 6caaee842e94), mathlib v4.19.0 (commit c44e0c8ee63ca166450922a373c7409c5d26b00b).
+
+r10 baseline (last build lines)
+$ lake build
+✔ [2825/2826] Built TYSemigroups
+Build completed successfully.
+$ lake env lean scripts/CheckAxioms.lean
+Axiom audit passed for 8075 project declarations: [propext, Quot.sound, Classical.choice]
+
+r11 full project
+$ lake build
+✔ [2842/2847] Built TYSemigroups.DrinfeldPivot
+✔ [2843/2847] Built TYSemigroups.CategoricalRedCurl
+✔ [2844/2847] Built TYSemigroups.Examples.F17CategoricalCurl
+✔ [2845/2847] Built TYSemigroups.BalancingPivot
+✔ [2846/2847] Built TYSemigroups
+Build completed successfully.
+$ lake env lean scripts/CheckAxioms.lean
+Axiom audit passed for 8601 project declarations: [propext, Quot.sound, Classical.choice]
+
+Independent checkout, initialized with no project build artifacts and using the pinned dependency cache. The original modules were compiled first, then the final source modules and root import.
+$ lake build
+✔ [2842/2847] Built TYSemigroups.DrinfeldPivot
+✔ [2843/2847] Built TYSemigroups.CategoricalRedCurl
+✔ [2844/2847] Built TYSemigroups.Examples.F17CategoricalCurl
+✔ [2845/2847] Built TYSemigroups.BalancingPivot
+✔ [2846/2847] Built TYSemigroups
+Build completed successfully.
+$ lake env lean scripts/CheckAxioms.lean
+Axiom audit passed for 8601 project declarations: [propext, Quot.sound, Classical.choice]
+
+Separate Lake project using r11 as a path dependency
+$ lake build
+✔ [2742/2743] Built Client
+Build completed successfully.
+
+Bundled client (from the repository root)
+$ (cd examples/RibbonClient && lake build)
+✔ [2742/2743] Built Client
+Build completed successfully.
+
+All commands exited 0. The audit script is unchanged from r10.

@@ -1,0 +1,52 @@
+TYSemigroups.Diagram.ErasedWord.localGlobalDimensionScalar_eq -> TYSemigroups.Diagram.ErasedWord.localGlobalDimension
+TYSemigroups.Diagram.ErasedWord.localGlobalDimensionScalar_eq -> TYSemigroups.Diagram.ErasedWord.localGlobalDimension -> TYSemigroups.Diagram.ErasedWord.localPivotal_dimensions
+TYSemigroups.TYChannels.Realization.card_cyclic_two -> TYSemigroups.TYBicharacter.Cyclic.squares_two
+TYSemigroups.TYChannels.Realization.card_cyclic_three -> TYSemigroups.TYBicharacter.Cyclic.squares_three
+TYSemigroups.TYChannels.Realization.card_cyclic_two -> TYSemigroups.TYChannels.Realization.card_classes -> TYSemigroups.TYChannels.Realization.classSignEquiv -> TYSemigroups.TYChannels.Realization.classParameterEquiv
+TYSemigroups.TYChannels.Realization.card_cyclic_three -> TYSemigroups.TYChannels.Realization.card_classes -> TYSemigroups.TYChannels.Realization.classSignEquiv -> TYSemigroups.TYChannels.Realization.classParameterEquiv
+TYSemigroups.ObstructionExamples.associative_uncategorifiable -> TYSemigroups.FusionRules.tensor_assoc
+TYSemigroups.ObstructionExamples.associative_uncategorifiable -> TYSemigroups.ObstructionExamples.symmetricGroup_noRealization -> TYSemigroups.TYChannels.Realization.necessary
+TYSemigroups.ObstructionExamples.triangular_noPentagon -> TYSemigroups.RecouplingRows.mixedScalar
+TYSemigroups.ObstructionExamples.triangular_fourier_isUnit -> TYSemigroups.TYBicharacter.fourier_mul_inverseFourier
+TYSemigroups.ObstructionExamples.trivial_noIsomorphism -> TYSemigroups.ObstructionExamples.trivial_contraction -> TYSemigroups.ObstructionExamples.equalColumns_kill -> TYSemigroups.ThreeRedExtraction.entry_spec
+TYSemigroups.Diagram.ErasedWord.localGlobalDimensionScalar_eq_zero_iff -> TYSemigroups.Diagram.ErasedWord.localGlobalDimensionScalar_eq -> TYSemigroups.Diagram.ErasedWord.localGlobalDimension -> TYSemigroups.Diagram.ErasedWord.localPivotal_dimensions
+TYSemigroups.Diagram.ErasedWord.localGlobalDimensionScalar_eq -> TYSemigroups.Diagram.ErasedWord.localGlobalDimension -> TYSemigroups.Pivotal.redDimension_sq
+TYSemigroups.FusionSemisimplicity.Grothendieck.sumSubcategory_equivalent_diagram -> TYSemigroups.TYChannels.Realization.recognizeFusionRules
+TYSemigroups.FusionSemisimplicity.Grothendieck.sumSubcategory_equivalent_diagram -> TYSemigroups.FusionSemisimplicity.Grothendieck.sumRealization
+TYSemigroups.FusionSemisimplicity.Grothendieck.sumRealization -> TYSemigroups.FusionSemisimplicity.Grothendieck.sumRealization._proof_26 -> TYSemigroups.FusionSemisimplicity.Grothendieck.redSquare_of_grothendieck
+TYSemigroups.FusionSemisimplicity.Grothendieck.sumRealization -> TYSemigroups.FusionSemisimplicity.Grothendieck.compareSums -> TYSemigroups.FusionSemisimplicity.sumCoordinates
+TYSemigroups.TYChannels.Realization.card_oneChannel_classes -> TYSemigroups.TYChannels.Realization.oneChannelClassEquiv -> TYSemigroups.TYChannels.Realization.oneChannelClassEquiv._proof_4 -> TYSemigroups.TYChannels.Realization.classify_one_channel
+TYSemigroups.TYChannels.Realization.oneChannelClassEquiv -> TYSemigroups.TYChannels.Realization.oneChannelClassEquiv._proof_4 -> TYSemigroups.TYChannels.Realization.realizeFourierModel
+TYSemigroups.TYChannels.Realization.realizeFourierModel -> TYSemigroups.TYChannels.Realization.exists_fourier_comparison
+TYSemigroups.TYChannels.Realization.realizeFourierModel -> TYSemigroups.TYChannels.Realization.exists_fourier_comparison -> TYSemigroups.TYChannels.exists_unital_categorical_fourier_data
+TYSemigroups.TYChannels.Realization.realizeFourierModel -> TYSemigroups.TYChannels.Realization.exists_fourier_comparison -> TYSemigroups.TYChannels.Realization.monoidalOfTable
+TYSemigroups.TYChannels.Realization.realizeFourierModel -> TYSemigroups.TYChannels.DiagramModel.raw_diagram
+TYSemigroups.TYChannels.Realization.monoidalOfTable -> TYSemigroups.TYChannels.Realization.monoidalOfTable._proof_1 -> TYSemigroups.TYChannels.Realization.extendBinary_natural
+TYSemigroups.TYChannels.Realization.monoidalOfTable -> TYSemigroups.TYChannels.Realization.monoidalOfTable._proof_2 -> TYSemigroups.TYChannels.Realization.simple_associativity_of_table
+TYSemigroups.TYChannels.Realization.monoidalOfTable -> TYSemigroups.TYChannels.Coherence.coreMonoidalOfStrands -> TYSemigroups.TYChannels.Coherence.coreMonoidalOfStrands._proof_2 -> TYSemigroups.TYChannels.Coherence.assoc_of_strands
+TYSemigroups.TYChannels.Realization.monoidalOfTable -> TYSemigroups.TYChannels.Realization.strandResolution
+TYSemigroups.TYChannels.Realization.simple_associativity_of_table -> TYSemigroups.TYChannels.Realization.associativity_of_channel_table
+TYSemigroups.TYChannels.DiagramModel.raw_diagram -> TYSemigroups.TYChannels.DiagramModel.raw_model -> TYSemigroups.TYChannels.DiagramModel.diagram_overlap
+TYSemigroups.TYChannels.DiagramModel.diagram_overlap -> TYSemigroups.TYChannels.DiagramModel.positive_overlap
+TYSemigroups.TYChannels.Realization.classifyData -> TYSemigroups.TYChannels.Realization.diagram_equivalence_of_isometry
+TYSemigroups.TYChannels.Realization.classifyData -> TYSemigroups.TYChannels.Realization.diagram_isometry_of_equivalence
+TYSemigroups.TYChannels.Realization.diagram_equivalence_of_isometry -> TYSemigroups.TYChannels.Realization.monoidalOfIsometry -> TYSemigroups.TYChannels.Realization.monoidalOfRelabelledTable -> TYSemigroups.TYChannels.Realization.monoidalOfRelabelledTable._proof_3 -> TYSemigroups.TYChannels.Realization.associatorTable_reindex
+TYSemigroups.TYChannels.Realization.diagram_equivalence_of_isometry -> TYSemigroups.TYChannels.Realization.monoidalOfIsometry -> TYSemigroups.TYChannels.Realization.monoidalOfRelabelledTable -> TYSemigroups.TYChannels.Realization.monoidalOfTable
+TYSemigroups.TYChannels.Realization.diagram_equivalence_preserves_data -> TYSemigroups.TYChannels.Realization.inducedGroupEquiv
+TYSemigroups.TYChannels.Realization.diagram_equivalence_preserves_data -> TYSemigroups.TYChannels.Realization.preservesParameters
+TYSemigroups.TYChannels.Realization.diagram_equivalence_preserves_data -> TYSemigroups.TYChannels.Realization.diagram_parameters -> TYSemigroups.TYChannels.DiagramModel.raw_diagram
+TYSemigroups.TYChannels.Realization.preservesParameters -> TYSemigroups.TYParameters.mixed_scalar_transport
+TYSemigroups.TYChannels.Realization.preservesParameters -> TYSemigroups.TYParameters.unit_scalar_transport
+TYSemigroups.TYChannels.Realization.inducedGroupEquiv -> TYSemigroups.TYChannels.Realization.blackImage_bijective -> TYSemigroups.TYChannels.Realization.labelMap_red_all
+TYSemigroups.TYChannels.Realization.existsUnique_fourier_data -> TYSemigroups.TYChannels.Realization.canonical_fourier -> TYSemigroups.TYChannels.Realization.parameters_eq_fourier
+TYSemigroups.TYChannels.Realization.classParameterEquiv -> TYSemigroups.TYChannels.Realization.classParameterEquiv._proof_12 -> TYSemigroups.TYChannels.Realization.classifyData
+TYSemigroups.TYChannels.Realization.classParameterEquiv -> TYSemigroups.TYChannels.Realization.classParameterEquiv._proof_12 -> TYSemigroups.TYChannels.Realization.realizeFourierModel
+TYSemigroups.TYChannels.Realization.card_cyclic_five -> TYSemigroups.TYChannels.Realization.card_classes -> TYSemigroups.TYChannels.Realization.classSignEquiv -> TYSemigroups.TYChannels.Realization.classParameterEquiv
+TYSemigroups.TYChannels.Realization.card_cyclic_five -> TYSemigroups.TYBicharacter.Cyclic.squares_five
+TYSemigroups.TYChannels.Realization.classify_cyclic -> TYSemigroups.TYBicharacter.Cyclic.isometry_iff
+TYSemigroups.Diagram.SixStrandPauli.rankOne_ambientClosures -> TYSemigroups.Diagram.SixStrandPauli.rankOne_closures
+TYSemigroups.Diagram.SixStrandPauli.rankOne_closures -> TYSemigroups.Diagram.SixStrandPauli.scalar_pair -> TYSemigroups.Diagram.RedPowerTrace.scalar_matrixUnit
+TYSemigroups.TYChannels.Realization.classifyRealizations -> TYSemigroups.TYChannels.Realization.inducedGroupEquiv
+TYSemigroups.TYChannels.Realization.classifyRealizations -> TYSemigroups.TYChannels.Realization.preservesParameters
+TYSemigroups.TYChannels.Realization.classifyRealizations -> TYSemigroups.TYChannels.Realization.equivalence_of_parameters -> TYSemigroups.TYChannels.Realization.monoidalOfIsometry
+Verified 51 project dependency paths.

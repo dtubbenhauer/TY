@@ -1,0 +1,26 @@
+✔ [3423/3443] Built TYSemigroups.TYClassificationRelabelling
+✔ [3424/3443] Built TYSemigroups.Examples.ComplexCyclicData
+✔ [3425/3443] Built TYSemigroups.Examples.OrderTwoMatrixUnitClosure
+✔ [3426/3443] Built TYSemigroups.Examples.OrderTwoReducedClosure
+✔ [3427/3443] Built TYSemigroups.Examples.IsingPhaseTable
+✔ [3428/3443] Built TYSemigroups.Examples.IsingHexagonEntry
+✔ [3429/3443] Built TYSemigroups.Examples.ComplexLoopClosures
+✔ [3430/3443] Built TYSemigroups.Examples.OrderTwoSmallBlocks
+✔ [3431/3443] Built TYSemigroups.SecondIndicator
+✔ [3432/3443] Built TYSemigroups.Examples.ComplexFourStrandProjector
+✔ [3433/3443] Built TYSemigroups.Examples.ComplexThreeRedDrawing
+✔ [3434/3443] Built TYSemigroups.Examples.ComplexCyclicAbsorption
+✔ [3435/3443] Built TYSemigroups.Examples.IsingBraidMatrices
+✔ [3436/3443] Built TYSemigroups.Examples.SingletonComplexTwists
+✔ [3437/3443] Built TYSemigroups.Examples.ComplexChannelBends
+✔ [3438/3443] Built TYSemigroups.Examples.ComplexCommutatorClosures
+✔ [3439/3443] Built TYSemigroups.Examples.TwoMonoidRecouplings
+✔ [3440/3443] Built TYSemigroups.Examples.ComplexCyclicFourier
+✔ [3441/3443] Built TYSemigroups.Examples.ComplexCyclicOperators
+✔ [3442/3443] Built TYSemigroups
+Build completed successfully.
+✔ [3442/3446] Built TYSemigroups.Examples.OutsideAssociators
+✔ [3443/3446] Built TYSemigroups.Examples.IdempotentGradedRecognition
+✔ [3444/3446] Built TYSemigroups.Examples.SmallRedBlocks
+✔ [3445/3446] Built TYSemigroups
+Build completed successfully.

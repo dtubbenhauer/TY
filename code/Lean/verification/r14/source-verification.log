@@ -1,0 +1,8 @@
+Independent staging checkout. The unchanged Lean toolchain and pinned package checkouts are shared.
+The previous baseline lake build rebuilt all 490 r13 modules from sources in this session.
+Seeded project modules: 490 ; each had byte-identical source in the authenticated r13 archive.
+Seeded r14 modules: 0. Seeded root modules: 0. The root import and every new module are built from source.
+Build snapshot: 529 library modules, 39 added since r13. Root SHA256 a108f83c0b99609d25b45750517a7560c7d89415d85ce9971a8c9ca8fad6ec60
+Final source parity: 529 library modules, project root, pins, Lake configuration and unchanged audit script all match the staged checkout.
+All 39 added modules and the root are present in the staged build log as Built.
+SHA256 of sorted SHA256/path inventory for the compared sources: 7468d41fb87dc694d99aba9bdd57ccc70cdb988bf53387d0b85097eb9f0bd24c

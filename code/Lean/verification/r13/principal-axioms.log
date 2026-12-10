@@ -1,0 +1,27 @@
+'TYSemigroups.BlackPresentation.Weighted.tensor_diagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TYSemigroups.BlackPresentation.Weighted.positivePresentationEquivalence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TYSemigroups.BlackAssociator.classification_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TYSemigroups.DirectedReassociation.pentagon_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TYSemigroups.TYChannels.raw_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TYSemigroups.TYChannels.exists_unital_categorical_fourier_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TYSemigroups.TYChannels.Realization.nonempty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TYSemigroups.TYChannels.Realization.automaticRigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TYSemigroups.TYChannels.Realization.blackGroupEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TYSemigroups.TYChannels.Realization.additiveEquivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TYSemigroups.FusionSemisimplicity.Grothendieck.redSquare_of_grothendieck' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TYSemigroups.FusionSemisimplicity.Grothendieck.comm_and_order_of_grothendieck' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TYSemigroups.FusionSemisimplicity.Grothendieck.sumSubcategoryRigid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TYSemigroups.Diagram.BlackStrands.wordSumFullyFaithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TYSemigroups.Diagram.RedPowerTrace.ambientClosure_eq_weighted_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

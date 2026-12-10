@@ -1,0 +1,5 @@
+OpenTargets.realizeFourierModel.{c, d, u, v} {A : Type u} {k : Type v} [CommGroup A] [Fintype A] [Field k]
+  [IsAlgClosed k] (M : Realization A k) : Prop
+OpenTargets.classifyData.{u, w, v} {A : Type u} {B : Type w} {k : Type v} [CommGroup A] [CommGroup B] [Fintype A]
+  [Fintype B] [Field k] (χ : TYBicharacter A k) (χ' : TYBicharacter B k) (τ τ' : k) (h : ↑(Fintype.card A) * τ ^ 2 = 1)
+  (h' : ↑(Fintype.card B) * τ' ^ 2 = 1) : Prop

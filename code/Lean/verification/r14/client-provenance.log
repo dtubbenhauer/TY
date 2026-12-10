@@ -1,0 +1,4 @@
+Bundled and external Client.lean 9b14af46741b8e7c8ce3a34ede617293f8744f931fdbc1fb270ed1652c90959b
+Bundled and external R13Targets.lean 599d2fadbb266c6c45de77d75433f7b311d0eea6e88c503ffff0e0e85c88d21c
+R13Targets.lean matches verification/r13/OpenTargets.lean byte for byte.
+Externally generated manifest points to ../../r14. Bundled manifest uses path ../.. . Both clients build in their own .lake/build.

@@ -1,0 +1,5 @@
+'FourierRecognitionClient.r13_realizeFourierModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierRecognitionClient.r13_classifyData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierRecognitionClient.opposite_normalizations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierRecognitionClient.characteristic_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierRecognitionClient.unit_channel_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

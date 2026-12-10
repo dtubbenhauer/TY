@@ -1,0 +1,49 @@
+r10 verification, 22 November 2026
+
+Toolchain
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
+mathlib v4.19.0, c44e0c8ee63ca166450922a373c7409c5d26b00b
+
+r09 baseline
+$ lake build
+Build completed successfully.
+Exit 0. The final line is shown.
+$ lake env lean scripts/CheckAxioms.lean
+Axiom audit passed for 7558 project declarations: [propext, Quot.sound, Classical.choice]
+Exit 0.
+
+r10 repository
+$ lake build
+✔ [2825/2826] Built TYSemigroups
+Build completed successfully.
+Exit 0.
+$ lake env lean scripts/CheckAxioms.lean
+Axiom audit passed for 8075 project declarations: [propext, Quot.sound, Classical.choice]
+Exit 0.
+
+Independent checkout
+The project was recompiled in a second source directory with its own empty
+project build directory and cached external dependencies. Lake rebuilt
+the final changed modules after their source was synchronized.
+$ lake build
+✔ [2824/2826] Built TYSemigroups.ReducedBraidingRedDetermination
+✔ [2825/2826] Built TYSemigroups
+Build completed successfully.
+Exit 0.
+$ lake env lean scripts/CheckAxioms.lean
+Axiom audit passed for 8075 project declarations: [propext, Quot.sound, Classical.choice]
+Exit 0.
+
+Downstream checks
+$ lake build
+Build completed successfully.
+Exit 0 in a separate sibling Lake project requiring the checkout by path.
+
+$ (cd examples/BraidingClient && lake build)
+Build completed successfully.
+Exit 0 in the bundled Lake client.
+
+The baseline toolchain, root dependency manifest and axiom checker are
+byte-for-byte unchanged. SHA-256 of scripts/CheckAxioms.lean:
+01b9cf49c708147a338151c38bbe436a9a3d26600a203831a25c1c9812fb880a

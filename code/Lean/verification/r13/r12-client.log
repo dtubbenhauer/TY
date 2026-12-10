@@ -1,0 +1,102 @@
+ℹ [3169/3170] Built Client
+info: ././././Client.lean:75:0: TYSemigroups.Diagram.Hopf.link_black_black.{u, u_1} {A S : Type u} {k : Type u_1} [CommGroup A] [Semigroup S]
+  [Fintype A] [Fintype S] [Field k] (I : GroupIdeal A S) (χ : TYBicharacter A k) {τ : k}
+  [hn : Fact (↑(Fintype.card A) * τ ^ 2 = 1)] (c : (additiveSemigroupal (globalRelations I χ τ)).Braiding)
+  (j : ErasedWord.LocalPivotalStructure χ ⋯) (a b : A) :
+  Hopf.link I χ c j (ErasedWord.simpleSum (GroupIdeal.whole A) χ (some a))
+      (ErasedWord.simpleSum (GroupIdeal.whole A) χ (some b)) =
+    𝟙 (MonoidalCategoryStruct.tensorUnit (Mat_ (ErasedWord.Object (globalRelations (GroupIdeal.whole A) χ τ))))
+info: ././././Client.lean:76:0: TYSemigroups.Diagram.Hopf.link_black_red.{u, u_1} {A S : Type u} {k : Type u_1} [CommGroup A] [Semigroup S] [Fintype A]
+  [Fintype S] [Field k] (I : GroupIdeal A S) (χ : TYBicharacter A k) {τ : k} [hn : Fact (↑(Fintype.card A) * τ ^ 2 = 1)]
+  (c : (additiveSemigroupal (globalRelations I χ τ)).Braiding) (j : ErasedWord.LocalPivotalStructure χ ⋯) (a : A) :
+  Hopf.link I χ c j (ErasedWord.simpleSum (GroupIdeal.whole A) χ (some a))
+      (ErasedWord.simpleSum (GroupIdeal.whole A) χ none) =
+    (Pivotal.redDimension ((ErasedWord.localPivotalEquiv χ ⋯) j) τ * χ.value a a) •
+      𝟙 (MonoidalCategoryStruct.tensorUnit (Mat_ (ErasedWord.Object (globalRelations (GroupIdeal.whole A) χ τ))))
+info: ././././Client.lean:77:0: TYSemigroups.Diagram.Hopf.link_red_black.{u, u_1} {A S : Type u} {k : Type u_1} [CommGroup A] [Semigroup S] [Fintype A]
+  [Fintype S] [Field k] (I : GroupIdeal A S) (χ : TYBicharacter A k) {τ : k} [hn : Fact (↑(Fintype.card A) * τ ^ 2 = 1)]
+  (c : (additiveSemigroupal (globalRelations I χ τ)).Braiding) (j : ErasedWord.LocalPivotalStructure χ ⋯) (a : A) :
+  Hopf.link I χ c j (ErasedWord.simpleSum (GroupIdeal.whole A) χ none)
+      (ErasedWord.simpleSum (GroupIdeal.whole A) χ (some a)) =
+    (Pivotal.redDimension ((ErasedWord.localPivotalEquiv χ ⋯) j) τ * χ.value a a) •
+      𝟙 (MonoidalCategoryStruct.tensorUnit (Mat_ (ErasedWord.Object (globalRelations (GroupIdeal.whole A) χ τ))))
+info: ././././Client.lean:78:0: TYSemigroups.Diagram.Hopf.link_red_red_alternating.{u, u_1} {A S : Type u} {k : Type u_1} [CommGroup A] [Semigroup S]
+  [Fintype A] [Fintype S] [Field k] (I : GroupIdeal A S) (χ : TYBicharacter A k) {τ : k}
+  [hn : Fact (↑(Fintype.card A) * τ ^ 2 = 1)] (c : (additiveSemigroupal (globalRelations I χ τ)).Braiding)
+  (j : ErasedWord.LocalPivotalStructure χ ⋯) [Decidable (∀ (a : A), χ.value a a = 1)] :
+  Hopf.link I χ c j (ErasedWord.simpleSum (GroupIdeal.whole A) χ none)
+      (ErasedWord.simpleSum (GroupIdeal.whole A) χ none) =
+    (if ∀ (a : A), χ.value a a = 1 then ↑(Braiding.parametersOfDiagram I χ ⋯ c).β ^ 2 * ↑(Fintype.card A) else 0) •
+      𝟙 (MonoidalCategoryStruct.tensorUnit (Mat_ (ErasedWord.Object (globalRelations (GroupIdeal.whole A) χ τ))))
+info: ././././Client.lean:79:0: TYSemigroups.Diagram.BraidClosure.power_expansion.{u, u_1} {A S : Type u} {k : Type u_1} [CommGroup A] [Semigroup S]
+  [Field k] [Fintype A] [Fintype S] (I : GroupIdeal A S) (χ : TYBicharacter A k) {τ : k}
+  [hn : Fact (↑(Fintype.card A) * τ ^ 2 = 1)] (c : (additiveSemigroupal (globalRelations I χ τ)).Braiding) (z : ℤ) :
+  BraidClosure.braidPower I χ c z =
+    ∑ a,
+      (↑(Braiding.parametersOfDiagram I χ ⋯ c).β / ↑((Braiding.parametersOfDiagram I χ ⋯ c).q a)) ^ z •
+        RedSites.binary (globalRelations I χ τ) a
+info: ././././Client.lean:80:0: TYSemigroups.Diagram.BraidClosure.closure_eq_value.{u, u_1} {A S : Type u} {k : Type u_1} [CommGroup A] [Semigroup S]
+  [Field k] [Fintype A] [Fintype S] (I : GroupIdeal A S) (χ : TYBicharacter A k) {τ : k}
+  [hn : Fact (↑(Fintype.card A) * τ ^ 2 = 1)] (c : (additiveSemigroupal (globalRelations I χ τ)).Braiding)
+  (j : ErasedWord.LocalPivotalStructure χ ⋯) (z : ℤ) :
+  RedPowerTrace.closureOfPivot I χ j 2 ⋯ (BraidClosure.braidPower I χ c z) =
+    BraidClosure.value I χ c ((ErasedWord.localPivotalEquiv χ ⋯) j) z • 𝟙 (IdealRelabelling.closureBoundary I χ)
+info: ././././Client.lean:81:0: TYSemigroups.Diagram.BraidClosure.closePair_eq_trace.{u, u_1} {A S : Type u} {k : Type u_1} [CommGroup A] [Semigroup S]
+  [Field k] [Fintype A] [Fintype S] (I : GroupIdeal A S) (χ : TYBicharacter A k) {τ : k}
+  [hn : Fact (↑(Fintype.card A) * τ ^ 2 = 1)] (ρ : Pivotal.Sign k) (f : RedSites.B (globalRelations I χ τ) 0) :
+  PivotalClosure.closePair I χ (↑↑ρ) f =
+    (RedPowerTrace.scalar I χ ρ (RedSites.word 0)) f •
+      ofRaw (globalRelations I χ τ) (Raw.id (Word.one (some I.localUnit)))
+info: ././././Client.lean:82:0: TYSemigroups.Diagram.BraidClosure.hopf_eq_two.{u, u_1} {A S : Type u} {k : Type u_1} [CommGroup A] [Semigroup S]
+  [Field k] [Fintype A] [Fintype S] (I : GroupIdeal A S) (χ : TYBicharacter A k) {τ : k}
+  [hn : Fact (↑(Fintype.card A) * τ ^ 2 = 1)] (c : (additiveSemigroupal (globalRelations I χ τ)).Braiding)
+  (j : ErasedWord.LocalPivotalStructure χ ⋯) :
+  Hopf.link I χ c j (ErasedWord.simpleSum (GroupIdeal.whole A) χ none)
+      (ErasedWord.simpleSum (GroupIdeal.whole A) χ none) =
+    BraidClosure.value I χ c ((ErasedWord.localPivotalEquiv χ ⋯) j) 2 •
+      𝟙 (MonoidalCategoryStruct.tensorUnit (Mat_ (ErasedWord.Object (globalRelations (GroupIdeal.whole A) χ τ))))
+info: ././././Client.lean:83:0: TYSemigroups.Diagram.BraidClosure.value_mod_four.{u, u_1} {A S : Type u} {k : Type u_1} [CommGroup A] [Semigroup S]
+  [Field k] [Fintype A] [Fintype S] (I : GroupIdeal A S) (χ : TYBicharacter A k) {τ : k}
+  [hn : Fact (↑(Fintype.card A) * τ ^ 2 = 1)] (c : (additiveSemigroupal (globalRelations I χ τ)).Braiding)
+  (ρ : Pivotal.Sign k) (z : ℤ) :
+  BraidClosure.value I χ c ρ z =
+    ↑(Braiding.parametersOfDiagram I χ ⋯ c).β ^ z *
+      if z % 4 = 0 then ↑(Fintype.card A)
+      else
+        if z % 4 = 1 then ∑ a, (↑((Braiding.parametersOfDiagram I χ ⋯ c).q a))⁻¹
+        else if z % 4 = 2 then ∑ a, χ.value a a else (Braiding.parametersOfDiagram I χ ⋯ c).gauss
+info: ././././Client.lean:84:0: TYSemigroups.Diagram.BraidClosure.trefoil_diagram.{u, u_1} {A S : Type u} {k : Type u_1} [CommGroup A] [Semigroup S]
+  [Field k] [Fintype A] [Fintype S] (I : GroupIdeal A S) (χ : TYBicharacter A k) {τ : k}
+  [hn : Fact (↑(Fintype.card A) * τ ^ 2 = 1)] (c : (additiveSemigroupal (globalRelations I χ τ)).Braiding)
+  (θ : Semigroupal.Balance c) :
+  BraidClosure.framedValue I χ c θ (-3) 3 =
+    Pivotal.redDimension ((Braiding.diagramBalanceEquiv I χ ⋯ c) θ) τ * ↑(Braiding.parametersOfDiagram I χ ⋯ c).β ^ 8
+info: ././././Client.lean:85:0: TYSemigroups.QuadraticCoordinates.diagramEquiv.{u_1} {n : ℕ} (B : Matrix (Fin n) (Fin n) (ZMod 2)) (hs : B.IsSymm)
+  (hu : IsUnit B) {τ : ℂ} (H : ↑(Fintype.card (QuadraticCoordinates.Labels n)) * τ ^ 2 = 1) {S : Type u_1} [Semigroup S]
+  [Fintype S] (I : GroupIdeal (QuadraticCoordinates.Labels n) S) (hc : ∀ (s t : S), s * t = t * s) :
+  (additiveSemigroupal (globalRelations I (QuadraticCoordinates.bicharacter B hs hu) τ)).Braiding ≃
+    QuadraticCoordinates.Bits n × Pivotal.Sign ℂ
+info: ././././Client.lean:86:0: TYSemigroups.QuadraticCoordinates.coordinate_red_crossing.{u_1} {n : ℕ} (B : Matrix (Fin n) (Fin n) (ZMod 2))
+  (hs : B.IsSymm) (hu : IsUnit B) {τ : ℂ} (H : ↑(Fintype.card (QuadraticCoordinates.Labels n)) * τ ^ 2 = 1)
+  {S : Type u_1} [Semigroup S] [Fintype S] (I : GroupIdeal (QuadraticCoordinates.Labels n) S)
+  (hc : ∀ (s t : S), s * t = t * s) (ℓ : QuadraticCoordinates.Bits n) (β : ℂˣ)
+  (hβ : ↑β ^ 2 = τ * (QuadraticCoordinates.refinement B hs hu ℓ).gauss) :
+  Braiding.redCrossing I (QuadraticCoordinates.bicharacter B hs hu)
+      (QuadraticCoordinates.diagramBraiding B hs hu H I hc ℓ β hβ) =
+    ∑ a,
+      (↑β / ↑(QuadraticCoordinates.formula B ℓ (Multiplicative.toAdd a))) •
+        RedSites.binary (globalRelations I (QuadraticCoordinates.bicharacter B hs hu) τ) a
+info: ././././Client.lean:87:0: TYSemigroups.QuadraticCoordinates.coordinate_red_twist.{u_1} {n : ℕ} (B : Matrix (Fin n) (Fin n) (ZMod 2))
+  (hs : B.IsSymm) (hu : IsUnit B) {τ : ℂ} (H : ↑(Fintype.card (QuadraticCoordinates.Labels n)) * τ ^ 2 = 1)
+  {S : Type u_1} [Semigroup S] [Fintype S] (I : GroupIdeal (QuadraticCoordinates.Labels n) S)
+  (hc : ∀ (s t : S), s * t = t * s) (ℓ : QuadraticCoordinates.Bits n) (β : ℂˣ)
+  (hβ : ↑β ^ 2 = τ * (QuadraticCoordinates.refinement B hs hu ℓ).gauss) (ρ : Pivotal.Sign ℂ) :
+  (↑((Braiding.diagramBalanceEquiv I (QuadraticCoordinates.bicharacter B hs hu) H
+                  (QuadraticCoordinates.diagramBraiding B hs hu H I hc ℓ β hβ)).symm
+              ρ)).hom.app
+      (Braiding.balanceStrand I (QuadraticCoordinates.bicharacter B hs hu) none) =
+    (↑↑ρ / ↑β) •
+      𝟙
+        ((𝟭 (DiagramSum (globalRelations I (QuadraticCoordinates.bicharacter B hs hu) τ))).obj
+          (Braiding.balanceStrand I (QuadraticCoordinates.bicharacter B hs hu) none))
+Build completed successfully.

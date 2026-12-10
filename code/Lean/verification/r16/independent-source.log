@@ -1,0 +1,3 @@
+All 567 library and root .lean files in the independent build match the release sources byte-for-byte.
+SHA-256 over relative path, NUL, binary SHA-256 of source (root followed by sorted modules): a60dc64d4961c4e802eb810e6d5ad077ef1d96d536d929261327a60f7b8c0f58
+Fresh r15 project artifacts came only from the logged baseline build of the authenticated archive, sharing external package caches. All new r16 library modules were compiled from this independent source checkout.

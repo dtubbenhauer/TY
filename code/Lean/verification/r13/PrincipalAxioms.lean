@@ -1,0 +1,17 @@
+import TYSemigroups
+open TYSemigroups
+#print axioms BlackPresentation.Weighted.tensor_diagram
+#print axioms BlackPresentation.Weighted.positivePresentationEquivalence
+#print axioms BlackAssociator.classification_iff
+#print axioms DirectedReassociation.pentagon_iff
+#print axioms TYChannels.raw_component
+#print axioms TYChannels.exists_unital_categorical_fourier_data
+#print axioms TYChannels.Realization.nonempty_iff
+#print axioms TYChannels.Realization.automaticRigid
+#print axioms TYChannels.Realization.blackGroupEquiv
+#print axioms TYChannels.Realization.additiveEquivalence
+#print axioms FusionSemisimplicity.Grothendieck.redSquare_of_grothendieck
+#print axioms FusionSemisimplicity.Grothendieck.comm_and_order_of_grothendieck
+#print axioms FusionSemisimplicity.Grothendieck.sumSubcategoryRigid
+#print axioms Diagram.BlackStrands.wordSumFullyFaithful
+#print axioms Diagram.RedPowerTrace.ambientClosure_eq_weighted_trace

@@ -1,0 +1,12 @@
+import Client
+
+#print axioms PaperReleaseClient.negative_cubic_closure
+#print axioms PaperReleaseClient.positive_quartic_closure
+#print axioms PaperReleaseClient.two_fourier_entries
+#print axioms PaperReleaseClient.corrected_source_column
+#print axioms PaperReleaseClient.fourth_row_other_root
+#print axioms PaperReleaseClient.negative_cubic_indicator
+#print axioms PaperReleaseClient.Classification.double_labels_mod_five
+#print axioms PaperReleaseClient.Classification.double_labels_not_autoequivalence
+#print axioms PaperReleaseClient.Classification.original_red_square
+#print axioms PaperReleaseClient.inequivalent_three_label_twists

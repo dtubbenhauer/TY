@@ -1,0 +1,35 @@
+Input archive: TY_Lean_2026-11-27_Paper_Aligned_Diagram_Computations_r15.zip af051137bb253817e0e3dd5e4cd108d50a8359d7d6517f8e400a71ac7710ac06
+Unchanged r15 library modules: 551
+55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea lean-toolchain
+e1bd0bbc287c880cee089e132a92f4f02d95f81765e9a120caa5bead2c4e4157 lake-manifest.json
+9222ba81da8c7881a3ffae27b1e35b9d7a7970573678b8c73c41ac56e4f1770d lakefile.toml
+01b9cf49c708147a338151c38bbe436a9a3d26600a203831a25c1c9812fb880a scripts/CheckAxioms.lean
+New library modules: 15
+  TYSemigroups/AdjoinedUnitAssociator.lean
+  TYSemigroups/AdjoinedUnitMonoidal.lean
+  TYSemigroups/AdjoinedUnitOldChannels.lean
+  TYSemigroups/AdjoinedUnitPairAssociator.lean
+  TYSemigroups/AdjoinedUnitRedPowers.lean
+  TYSemigroups/AdjoinedUnitSupport.lean
+  TYSemigroups/AdjoinedUnitTensorComparison.lean
+  TYSemigroups/CompareTensorEquivalence.lean
+  TYSemigroups/ErasedFixedCombDecomposition.lean
+  TYSemigroups/Examples/DoubledGroupAbsorption.lean
+  TYSemigroups/Examples/OrderTwoConjugatedPauli.lean
+  TYSemigroups/Examples/OrderTwoErasedDecompositions.lean
+  TYSemigroups/Examples/OrderTwoPowerDecompositions.lean
+  TYSemigroups/FixedCombDecomposition.lean
+  TYSemigroups/RedDecompositionEntries.lean
+Root directly imports all 566 library modules.
+New library modules contain no sorry, admit, native_decide, unsafe or axiom declarations.
+mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+plausible 77e08eddc486491d7b9e470926b3dbe50319451a
+LeanSearchClient 25078369972d295301f5a1e53c3e5850cf6d9d4c
+importGraph e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b
+proofwidgets c4919189477c3221e6a204008998b0d724f49904
+aesop 5d50b08dedd7d69b3d9b3176e0d58a23af228884
+Qq fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02
+batteries f5d04a9c4973d401c8c92500711518f7c656f034
+Cli 02dbd02bc00ec4916e99b04b2245b30200e200d0
+cf59d9532026091afb30c44815ecaa1b33a63a55a9c19245b87e1d55f1567e8d  dev16/external-client/Client.lean
+cf59d9532026091afb30c44815ecaa1b33a63a55a9c19245b87e1d55f1567e8d  r16/examples/ExtensionClient/Client.lean

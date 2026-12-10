@@ -1,0 +1,77 @@
+TYSemigroups.Examples.SmallRedBlocks.doubledOdd -> TYSemigroups.Examples.SmallRedBlocks.oddTwoBlock -> TYSemigroups.Diagram.RedBlocks.oddCardEquiv
+TYSemigroups.Examples.SmallRedBlocks.doubledEven -> TYSemigroups.Examples.SmallRedBlocks.evenTwoBlocks -> TYSemigroups.Diagram.RedBlocks.evenCardEquiv
+TYSemigroups.Examples.SmallRedBlocks.idempotentMonoidPower -> TYSemigroups.Examples.SmallRedBlocks.singletonPower -> TYSemigroups.Examples.SmallRedBlocks.singletonPower._proof_19 -> TYSemigroups.Diagram.RedBlocks.finrank_end_redPower -> TYSemigroups.Diagram.mixedWord_finrank
+TYSemigroups.Examples.SmallRedBlocks.even_two_simple_columns -> TYSemigroups.Diagram.RedCells.even_simple_classification
+TYSemigroups.Examples.SmallRedBlocks.two_column_sizes -> TYSemigroups.Diagram.RedCells.odd_simple_finrank
+TYSemigroups.Examples.SmallRedBlocks.two_column_sizes -> TYSemigroups.Diagram.RedCells.even_simple_finrank
+TYSemigroups.Examples.SmallRedBlocks.squareTwo_resolution -> TYSemigroups.Examples.SmallRedBlocks.squareTwoBlocks_projectors
+TYSemigroups.Examples.SmallRedBlocks.squareTwoBlocks_projectors -> TYSemigroups.Diagram.BlackStrand.binarySpectrum
+TYSemigroups.Examples.SmallRedBlocks.idempotentMonoidPower -> TYSemigroups.Examples.SmallRedBlocks.singletonPower -> TYSemigroups.Examples.SmallRedBlocks.singletonPower._proof_19 -> TYSemigroups.Diagram.RedBlocks.finrank_end_redPower
+TYSemigroups.Examples.SmallRedBlocks.idempotentMonoidPower -> TYSemigroups.Examples.SmallRedBlocks.singletonPower -> TYSemigroups.Examples.SmallRedBlocks.singletonPower._proof_20 -> finrank_eq_one_iff_of_nonzero'
+TYSemigroups.Examples.IdempotentGrading.equivalentGraded -> TYSemigroups.Examples.IdempotentGrading.equivalentGradedOfNorm -> TYSemigroups.Examples.IdempotentGrading.productIso
+TYSemigroups.Examples.IdempotentGrading.equivalentGraded -> TYSemigroups.Examples.IdempotentGrading.equivalentGradedOfNorm -> TYSemigroups.BlackAssociator.exists_monoidal_equivalence
+TYSemigroups.Examples.IdempotentGrading.gradedEquivalence_iff_class_eq -> TYSemigroups.BlackGraded.Gauge.gradedMonoidalEquivalence_iff
+TYSemigroups.Examples.IdempotentGrading.gradedEquivalence_iff_class_eq -> TYSemigroups.Examples.IdempotentGrading.M₃.aut_eq_refl
+TYSemigroups.Examples.BraidingOutsideIdeal.outside_sms_entry -> TYSemigroups.Diagram.simpleAssociator_entry
+TYSemigroups.Examples.BraidingOutsideIdeal.outside_smm_e_entry -> TYSemigroups.Diagram.simpleAssociator_entry
+TYSemigroups.Examples.BraidingOutsideIdeal.outside_smm_a_entry -> TYSemigroups.Diagram.simpleAssociator_entry
+TYSemigroups.Examples.IsingPhaseTable.channel_cup_slides -> TYSemigroups.Diagram.VertexSlides.leftBend_projection
+TYSemigroups.Examples.IsingPhaseTable.channel_cap_slides -> TYSemigroups.Diagram.VertexSlides.rightCap_splitting
+TYSemigroups.Examples.TwoMonoidRecouplings.Idempotent.redSquareLocal -> TYSemigroups.Examples.TwoMonoidRecouplings.Idempotent.redSquareLocal._proof_6 -> TYSemigroups.Diagram.ErasedWord.simpleFusion_complete
+TYSemigroups.Examples.TwoMonoidRecouplings.Idempotent.splitting_row -> TYSemigroups.Diagram.ThreeRedTrees.change_left_splitting
+TYSemigroups.Pivotal.secondIndicatorTurn -> CategoryTheory.tensorLeftHomEquiv
+TYSemigroups.Pivotal.secondIndicatorTurn -> CategoryTheory.tensorRightHomEquiv
+TYSemigroups.TYChannels.Realization.hasMonoidalInverse_of_core -> CategoryTheory.Equivalence.inverseMonoidal
+TYSemigroups.TYChannels.Realization.recognizeFusionRulesWithInverse -> TYSemigroups.TYChannels.Realization.recognizeFusionRules
+TYSemigroups.TYChannels.Realization.recognizeFusionRulesWithInverse -> TYSemigroups.TYChannels.Realization.hasMonoidalInverse_of_core
+TYSemigroups.TYChannels.Realization.classifyDataWithRelabelling -> TYSemigroups.TYChannels.Realization.diagram_equivalence_preserves_data
+TYSemigroups.TYChannels.Realization.classifyDataWithRelabelling -> TYSemigroups.TYChannels.Realization.inducedStrandIso
+TYSemigroups.TYChannels.Realization.classifyDataWithRelabelling -> TYSemigroups.TYChannels.Realization.monoidalOfIsometry
+TYSemigroups.TYChannels.Realization.classifyDataWithRelabelling -> TYSemigroups.TYChannels.DiagramModel.raw_diagram
+TYSemigroups.Examples.ComplexCyclic.C3_forward -> TYSemigroups.Examples.ComplexCyclic.forward_eq -> TYSemigroups.Diagram.simpleAssociator_fourier
+TYSemigroups.Examples.ComplexCyclic.C3_backward -> TYSemigroups.Examples.ComplexCyclic.backward_eq -> TYSemigroups.Diagram.simpleAssociator_inverseFourier
+TYSemigroups.Examples.ComplexCyclic.C4_forward -> TYSemigroups.Examples.ComplexCyclic.forward_eq -> TYSemigroups.Diagram.simpleAssociator_fourier
+TYSemigroups.Examples.ComplexCyclic.C4_backward -> TYSemigroups.Examples.ComplexCyclic.backward_eq -> TYSemigroups.Diagram.simpleAssociator_inverseFourier
+TYSemigroups.Examples.ComplexCyclic.C3_tree_changes -> TYSemigroups.Diagram.ThreeRedTrees.change_left_splitting
+TYSemigroups.Examples.ComplexCyclic.C3_tree_changes -> TYSemigroups.Diagram.ThreeRedTrees.change_left_fusion
+TYSemigroups.Examples.ComplexCyclic.C3_mixed_fusion -> TYSemigroups.Diagram.recoupling_eq
+TYSemigroups.Examples.ComplexCyclic.drawnSandwich_ne_printed_complex -> TYSemigroups.Examples.ComplexCyclic.drawnSandwich_complex -> TYSemigroups.Diagram.ThreeRedTrees.triple_projector
+TYSemigroups.Examples.ComplexCyclic.drawnSandwich_ne_printed_complex -> TYSemigroups.Diagram.ThreeRedTrees.evaluate_matrixUnit
+TYSemigroups.Examples.ComplexCyclic.diagonalSandwich_complex -> TYSemigroups.Diagram.ThreeRedTrees.repeated_projector
+TYSemigroups.Examples.ComplexCyclic.fourStrand_polynomial_pairUnit -> TYSemigroups.Examples.ComplexCyclic.fourStrand_rootPolynomial
+TYSemigroups.Examples.ComplexCyclic.fourStrand_polynomial_pairUnit -> TYSemigroups.Diagram.FourStrandBlock.pairUnit_from_projectors
+TYSemigroups.Examples.ComplexCyclic.cubicCommutator_closure -> TYSemigroups.Examples.ComplexCyclic.cubicCommutator_scalar -> TYSemigroups.Examples.ComplexCyclic.cubicCommutator_eq -> TYSemigroups.Examples.ComplexCyclic.cubic_weyl -> TYSemigroups.Diagram.RedSites.u_adjacent
+TYSemigroups.Examples.ComplexCyclic.cubicCommutator_closure -> TYSemigroups.Diagram.RedPowerTrace.ambientClosure_eq_scalar
+TYSemigroups.Examples.ComplexCyclic.cubicCommutator_closure -> TYSemigroups.Examples.ComplexCyclic.cubicCommutator_scalar -> TYSemigroups.Pivotal.redDimension_positiveSign
+TYSemigroups.Examples.ComplexCyclic.quarticCommutator_closure -> TYSemigroups.Examples.ComplexCyclic.quarticCommutator_scalar -> TYSemigroups.Examples.ComplexCyclic.quarticCommutator_eq -> TYSemigroups.Diagram.RedSites.adjacent_commutator
+TYSemigroups.Examples.ComplexCyclic.quarticCommutator_closure -> TYSemigroups.Diagram.RedPowerTrace.ambientClosure_eq_scalar
+TYSemigroups.Examples.ComplexCyclic.quarticCommutator_closure -> TYSemigroups.Examples.ComplexCyclic.quarticCommutator_scalar -> TYSemigroups.Pivotal.redDimension_positiveSign
+TYSemigroups.Examples.ComplexCyclic.cubicCommutator_normalized -> TYSemigroups.Diagram.RedPowerTrace.normalized_one
+TYSemigroups.Examples.ComplexCyclic.quarticCommutator_normalized -> TYSemigroups.Diagram.RedPowerTrace.normalized_one
+TYSemigroups.Examples.ComplexCyclic.cubic_partial_channel -> TYSemigroups.Diagram.PivotalClosure.partialPair_binaryProjector
+TYSemigroups.Examples.ComplexCyclic.cubic_raw_loop -> TYSemigroups.Diagram.RedDuality.loop
+TYSemigroups.Examples.ComplexCyclic.absorption_projectors_closure -> TYSemigroups.Examples.ComplexCyclic.absorption_generator_closure -> TYSemigroups.Diagram.AbsorptionComparison.close_comparison
+TYSemigroups.Examples.ComplexCyclic.C3_matrixUnit_expansion -> TYSemigroups.Examples.ComplexCyclic.C3_moving_matrixUnit -> TYSemigroups.Examples.ComplexCyclic.right_action -> TYSemigroups.Diagram.ThreeRedTrees.IL_right_fourier
+TYSemigroups.Examples.IsingClosure.first_splitting_matrix -> TYSemigroups.Diagram.ThreeRedBraid.first_matrix
+TYSemigroups.Examples.IsingClosure.second_on_unit_tree -> TYSemigroups.Examples.IsingClosure.second_splitting_matrix -> TYSemigroups.Diagram.ThreeRedBraid.second_entry
+TYSemigroups.Examples.IsingClosure.second_on_unit_tree -> TYSemigroups.Examples.IsingClosure.action_on_tree -> TYSemigroups.Diagram.ThreeRedTrees.endThreeEquiv_matrixUnit
+TYSemigroups.Examples.IsingClosure.second_fourth_on_tree -> TYSemigroups.Examples.IsingClosure.second_square_on_tree -> TYSemigroups.Diagram.Braiding.placedRedCrossing_sq_eq_clock
+TYSemigroups.Examples.IsingClosure.second_fourth_on_tree -> TYSemigroups.Examples.IsingClosure.second_square_on_tree -> TYSemigroups.Diagram.ThreeRedTrees.IL_right_fourier
+TYSemigroups.Examples.IsingClosure.hexagon_unit_to_unit -> TYSemigroups.Examples.IsingClosure.hexagon_recouple_entry
+TYSemigroups.Examples.IsingClosure.hexagon_unit_to_unit -> TYSemigroups.Diagram.Braiding.coordinate_rows
+TYSemigroups.Examples.IsingPhaseTable.braiding_cases -> TYSemigroups.Diagram.Braiding.diagramBraidingEquiv
+TYSemigroups.Examples.IsingPhaseTable.braiding_cases -> TYSemigroups.Examples.IsingPhaseTable.phase_square
+TYSemigroups.Examples.IsingPhaseTable.red_crossing_table -> TYSemigroups.Diagram.Braiding.redCrossing_eq_sum
+TYSemigroups.Examples.IsingPhaseTable.red_twist_table -> TYSemigroups.Diagram.Braiding.positiveBalance_red
+TYSemigroups.Examples.IsingPhaseTable.red_twist_table -> TYSemigroups.Examples.IsingPhaseTable.canonical_sign
+TYSemigroups.Diagram.ErasedWord.secondIndicator_positive_red -> TYSemigroups.Pivotal.secondIndicatorOperator -> TYSemigroups.Pivotal.secondIndicatorOperator._proof_1 -> TYSemigroups.Pivotal.secondIndicatorTurn_eq_cupRotation
+TYSemigroups.Diagram.ErasedWord.secondIndicator_positive_red -> TYSemigroups.Diagram.ErasedWord.secondIndicator_red -> TYSemigroups.Diagram.ErasedWord.rotateRedCup_trace
+TYSemigroups.Diagram.ErasedWord.secondIndicator_positive_red -> TYSemigroups.Diagram.ErasedWord.secondIndicator_red -> TYSemigroups.Diagram.ErasedWord.rotateRedCup_trace -> TYSemigroups.Diagram.ErasedWord.redUnitCup_finrank
+TYSemigroups.Diagram.ErasedWord.includeTwoOutput_secondIndicator -> TYSemigroups.Diagram.ErasedWord.includeTwoOutput_rotate
+TYSemigroups.Examples.SingletonComplexTwists.crossing_sq_minus -> TYSemigroups.Examples.SingletonComplexTwists.crossing
+TYSemigroups.Diagram.OrderTwoSmallBlocks.projector_word_blocks -> TYSemigroups.Diagram.FourStrandBlock.orderTwo_projector_word
+TYSemigroups.Diagram.OrderTwoSmallBlocks.projector_word_blocks -> TYSemigroups.Diagram.FourStrandBlock.evenEquiv_pairUnit
+TYSemigroups.ComplexOrderTwo.offDiagonal_nilpotent -> TYSemigroups.Diagram.ThreeRedTrees.matrixUnit_comp
+TYSemigroups.ComplexOrderTwo.offDiagonal_nilpotent -> TYSemigroups.Diagram.ThreeRedTrees.matrixUnits_independent
+TYSemigroups.Diagram.RedSites.orderTwoTriple_sq_scalar -> TYSemigroups.Diagram.RedSites.orderTwoTriple_sq
+Verified 76 dependency paths.
